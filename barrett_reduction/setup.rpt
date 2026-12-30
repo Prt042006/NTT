@@ -1,3 +1,4 @@
+Information: Updating design information... (UID-85)
  
 ****************************************
 Report : timing
@@ -6,193 +7,673 @@ Report : timing
         -max_paths 5
 Design : barrett_synth_wrap
 Version: W-2024.09-SP4
-Date   : Wed Dec 30 19:22:33 2026
+Date   : Wed Dec 30 19:48:23 2026
 ****************************************
 
-Operating Conditions: tsl18fs120_scl_ff   Library: tsl18fs120_scl_ff
+Operating Conditions: tsl18fs120_scl_ss   Library: tsl18fs120_scl_ss
 Wire Load Model Mode: top
 
-  Startpoint: mu_reg_reg[5]
+  Startpoint: mu_reg_reg[14]
               (rising edge-triggered flip-flop clocked by clk)
-  Endpoint: r_reg[12] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: r_reg[26] (rising edge-triggered flip-flop clocked by clk)
   Path Group: clk
   Path Type: max
 
   Des/Clust/Port     Wire Load Model       Library
   ------------------------------------------------
-  barrett_synth_wrap 280000                tsl18fs120_scl_ff
+  barrett_synth_wrap 280000                tsl18fs120_scl_ss
 
   Point                                    Incr       Path
   -----------------------------------------------------------
   clock clk (rise edge)                    0.00       0.00
   clock network delay (ideal)              0.00       0.00
-  mu_reg_reg[5]/CP (dfcrq1)                0.00       0.00 r
-  mu_reg_reg[5]/Q (dfcrq1)                 0.41       0.41 r
-  u_dut/mu[5] (Barrett_reminder)           0.00       0.41 r
-  u_dut/U1067/Z (buffd1)                   0.47       0.88 r
-  u_dut/U54/ZN (inv0d7)                    0.42       1.30 f
-  u_dut/U96/Z (buffd3)                     0.43       1.72 f
-  u_dut/U1069/Z (buffd1)                   0.35       2.08 f
-  u_dut/U1070/ZN (aoi22d1)                 0.26       2.34 r
-  u_dut/U1090/ZN (inv0d0)                  0.08       2.41 f
-  u_dut/U1091/ZN (nr03d0)                  0.34       2.76 r
-  u_dut/U56/ZN (inv0d0)                    0.35       3.10 f
-  u_dut/U687/ZN (inv0d2)                   0.40       3.50 r
-  u_dut/U4754/ZN (aoi22d1)                 0.04       3.55 f
-  u_dut/U118/ZN (nd02d0)                   0.10       3.64 r
-  u_dut/U4755/ZN (nr02d0)                  0.08       3.72 f
-  u_dut/U122/ZN (nd02d0)                   0.08       3.81 r
-  u_dut/U4756/ZN (inv0d0)                  0.07       3.88 f
-  u_dut/U4761/ZN (oai21d1)                 0.15       4.03 r
-  u_dut/intadd_234/U58/CO (ad01d0)         0.15       4.18 r
-  u_dut/intadd_234/U57/S (ad01d0)          0.18       4.36 f
-  u_dut/U1304/ZN (inv0d0)                  0.12       4.48 r
-  u_dut/U130/ZN (nd02d0)                   0.10       4.58 f
-  u_dut/U4934/Z (aor21d1)                  0.14       4.72 f
-  u_dut/intadd_268/U7/CO (ad01d0)          0.20       4.92 f
-  u_dut/intadd_268/U6/CO (ad01d0)          0.19       5.11 f
-  u_dut/intadd_268/U5/CO (ad01d0)          0.19       5.30 f
-  u_dut/intadd_268/U4/CO (ad01d0)          0.19       5.49 f
-  u_dut/intadd_268/U3/CO (ad01d0)          0.19       5.68 f
-  u_dut/intadd_268/U2/CO (ad01d0)          0.21       5.89 f
-  u_dut/U1281/ZN (aoim21d1)                0.13       6.02 f
-  u_dut/U1292/CO (ad01d0)                  0.17       6.19 f
-  u_dut/U1282/ZN (inv0d0)                  0.16       6.34 r
-  u_dut/U4946/ZN (oai21d1)                 0.08       6.42 f
-  u_dut/intadd_277/U5/CO (ad01d0)          0.19       6.61 f
-  u_dut/intadd_277/U4/CO (ad01d0)          0.19       6.79 f
-  u_dut/intadd_277/U3/CO (ad01d0)          0.19       6.98 f
-  u_dut/intadd_277/U2/CO (ad01d0)          0.21       7.19 f
-  u_dut/U4947/Z (aor21d1)                  0.15       7.35 f
-  u_dut/intadd_251/U13/CO (ad01d0)         0.18       7.52 f
-  u_dut/intadd_251/U12/CO (ad01d0)         0.19       7.71 f
-  u_dut/intadd_251/U11/CO (ad01d0)         0.19       7.90 f
-  u_dut/intadd_251/U10/CO (ad01d0)         0.19       8.09 f
-  u_dut/intadd_251/U9/CO (ad01d0)          0.19       8.28 f
-  u_dut/intadd_251/U8/CO (ad01d0)          0.19       8.47 f
-  u_dut/intadd_251/U7/CO (ad01d0)          0.19       8.65 f
-  u_dut/intadd_251/U6/CO (ad01d0)          0.19       8.84 f
-  u_dut/intadd_251/U5/CO (ad01d0)          0.19       9.03 f
-  u_dut/intadd_251/U4/CO (ad01d0)          0.19       9.22 f
-  u_dut/intadd_251/U3/CO (ad01d0)          0.19       9.41 f
-  u_dut/intadd_251/U2/CO (ad01d0)          0.21       9.61 f
-  u_dut/U4951/ZN (inv0d0)                  0.11       9.72 r
-  u_dut/U4952/ZN (oai21d1)                 0.07       9.79 f
-  u_dut/intadd_269/U7/CO (ad01d0)          0.18       9.97 f
-  u_dut/intadd_269/U6/CO (ad01d0)          0.19      10.16 f
-  u_dut/intadd_269/U5/CO (ad01d0)          0.19      10.35 f
-  u_dut/intadd_269/U4/CO (ad01d0)          0.19      10.54 f
-  u_dut/intadd_269/U3/CO (ad01d0)          0.19      10.72 f
-  u_dut/intadd_269/U2/CO (ad01d0)          0.22      10.94 f
-  u_dut/U236/CO (cg01d0)                   0.17      11.11 f
-  u_dut/U1459/ZN (aoim21d1)                0.13      11.24 f
-  u_dut/U1464/CO (ad01d0)                  0.20      11.44 f
-  u_dut/U4953/Z (aor21d1)                  0.15      11.60 f
-  u_dut/intadd_272/U6/CO (ad01d0)          0.18      11.78 f
-  u_dut/intadd_272/U5/CO (ad01d0)          0.19      11.96 f
-  u_dut/intadd_272/U4/CO (ad01d0)          0.19      12.15 f
-  u_dut/intadd_272/U3/CO (ad01d0)          0.19      12.34 f
-  u_dut/intadd_272/U2/CO (ad01d0)          0.18      12.52 f
-  u_dut/U1177/ZN (inv0d0)                  0.16      12.67 r
-  u_dut/U4955/ZN (oai21d1)                 0.08      12.75 f
-  u_dut/intadd_253/U12/CO (ad01d0)         0.19      12.93 f
-  u_dut/intadd_253/U11/CO (ad01d0)         0.19      13.12 f
-  u_dut/intadd_253/U10/CO (ad01d0)         0.19      13.31 f
-  u_dut/intadd_253/U9/CO (ad01d0)          0.19      13.50 f
-  u_dut/intadd_253/U8/CO (ad01d0)          0.19      13.69 f
-  u_dut/intadd_253/U7/CO (ad01d0)          0.19      13.88 f
-  u_dut/intadd_253/U6/CO (ad01d0)          0.19      14.06 f
-  u_dut/intadd_253/U5/CO (ad01d0)          0.19      14.25 f
-  u_dut/intadd_253/U4/CO (ad01d0)          0.19      14.44 f
-  u_dut/intadd_253/U3/CO (ad01d0)          0.19      14.63 f
-  u_dut/intadd_253/U2/S (ad01d0)           0.23      14.86 r
-  u_dut/U396/ZN (nd02d0)                   0.13      14.99 f
-  u_dut/U1157/ZN (oai21d1)                 0.10      15.09 r
-  u_dut/U397/Z (or02d0)                    0.12      15.21 r
-  u_dut/U426/ZN (nd02d0)                   0.10      15.31 f
-  u_dut/U570/S (ad01d1)                    0.52      15.83 r
-  u_dut/U11/ZN (invbd2)                    0.58      16.41 f
-  u_dut/U5004/ZN (nd03d0)                  0.21      16.62 r
-  u_dut/U5005/ZN (aon211d1)                0.17      16.79 f
-  u_dut/U625/ZN (inv0d1)                   0.30      17.09 r
-  u_dut/U626/ZN (aoi22d1)                  0.07      17.15 f
-  u_dut/U5251/ZN (nd03d0)                  0.12      17.27 r
-  u_dut/U5252/ZN (aon211d1)                0.11      17.37 f
-  u_dut/intadd_257/U9/CO (ad01d0)          0.23      17.60 f
-  u_dut/intadd_257/U8/CO (ad01d0)          0.19      17.79 f
-  u_dut/intadd_257/U7/CO (ad01d0)          0.19      17.98 f
-  u_dut/intadd_257/U6/CO (ad01d0)          0.19      18.17 f
-  u_dut/intadd_257/U5/CO (ad01d0)          0.19      18.36 f
-  u_dut/intadd_257/U4/CO (ad01d0)          0.19      18.54 f
-  u_dut/intadd_257/U3/CO (ad01d0)          0.19      18.73 f
-  u_dut/intadd_257/U2/CO (ad01d0)          0.15      18.88 f
-  u_dut/U1749/ZN (inv0d0)                  0.39      19.26 r
-  u_dut/U1750/ZN (oaim22d1)                0.11      19.37 f
-  u_dut/U1770/CO (ad01d0)                  0.23      19.60 f
-  u_dut/U1756/ZN (aoi21d1)                 0.19      19.79 r
-  u_dut/U1768/ZN (nr02d0)                  0.10      19.89 f
-  u_dut/U5254/ZN (aoi21d1)                 0.12      20.01 r
-  u_dut/intadd_265/U7/S (ad01d0)           0.21      20.22 f
-  u_dut/U1789/ZN (inv0d0)                  0.16      20.38 r
-  u_dut/U1793/Z (mx02d1)                   0.16      20.55 r
-  u_dut/U1794/ZN (aoi22d1)                 0.07      20.61 f
-  u_dut/U1824/CO (ad01d0)                  0.24      20.85 f
-  u_dut/U1818/CO (ad01d0)                  0.22      21.07 f
-  u_dut/U1799/ZN (aoi21d1)                 0.15      21.22 r
-  u_dut/U1809/CO (ad01d0)                  0.15      21.37 r
-  u_dut/U420/CO (ad01d0)                   0.25      21.63 r
-  u_dut/U5622/ZN (aoi22d1)                 0.08      21.71 f
-  u_dut/U5674/CO (ad01d0)                  0.22      21.93 f
-  u_dut/U5710/CO (ad01d0)                  0.15      22.08 f
-  u_dut/U5711/Z (xr03d1)                   0.20      22.28 r
-  u_dut/U5712/Z (xr03d1)                   0.19      22.47 f
-  u_dut/U5713/Z (xr03d1)                   0.19      22.67 r
-  u_dut/U5714/Z (xr03d1)                   0.20      22.86 f
-  u_dut/U5718/Z (xr03d1)                   0.17      23.04 f
-  u_dut/U67/ZN (nd03d0)                    0.08      23.12 r
-  u_dut/U5719/ZN (aon211d1)                0.09      23.21 f
-  u_dut/U66/ZN (nd03d0)                    0.10      23.31 r
-  u_dut/U5720/ZN (aon211d1)                0.09      23.39 f
-  u_dut/U65/ZN (nd03d0)                    0.10      23.49 r
-  u_dut/U5721/ZN (aon211d1)                0.09      23.58 f
-  u_dut/U64/ZN (nd03d0)                    0.09      23.67 r
-  u_dut/U5722/ZN (aon211d1)                0.09      23.76 f
-  u_dut/U63/ZN (nd03d0)                    0.09      23.85 r
-  u_dut/U5723/ZN (aon211d1)                0.09      23.94 f
-  u_dut/U62/ZN (nd03d0)                    0.09      24.04 r
-  u_dut/U5724/ZN (aon211d1)                0.09      24.12 f
-  u_dut/U61/ZN (nd03d0)                    0.09      24.22 r
-  u_dut/U5725/ZN (aon211d1)                0.09      24.31 f
-  u_dut/U60/ZN (nd03d0)                    0.09      24.40 r
-  u_dut/U5726/ZN (aon211d1)                0.09      24.49 f
-  u_dut/U59/ZN (nd03d0)                    0.09      24.58 r
-  u_dut/U5727/ZN (aon211d1)                0.08      24.66 f
-  u_dut/U5739/Z (xr03d1)                   0.19      24.85 f
-  u_dut/U5791/ZN (aoi31d1)                 0.10      24.95 r
-  u_dut/U5792/ZN (aon211d1)                0.28      25.23 f
-  u_dut/U5793/ZN (inv0d1)                  0.42      25.65 r
-  u_dut/U1/ZN (inv0d1)                     0.37      26.02 f
-  u_dut/U5825/ZN (oai211d1)                0.15      26.17 r
-  u_dut/U476/ZN (nd02d0)                   0.08      26.25 f
-  u_dut/U5826/ZN (oai21d1)                 0.06      26.31 r
-  u_dut/r[12] (Barrett_reminder)           0.00      26.31 r
-  r_reg[12]/D (dfcrq1)                     0.00      26.31 r
-  data arrival time                                  26.31
+  mu_reg_reg[14]/CP (deprq1)               0.00       0.00 r
+  mu_reg_reg[14]/Q (deprq1)                0.69       0.69 r
+  U430/ZN (invbd4)                         0.25       0.94 f
+  U4471/ZN (xn02d2)                        0.53       1.47 r
+  U4477/ZN (nd02d1)                        0.28       1.75 f
+  U4482/ZN (inv0d4)                        0.41       2.15 r
+  U6906/ZN (nd02d0)                        0.22       2.37 f
+  U1892/ZN (nd03d1)                        0.27       2.64 r
+  U6911/ZN (nd02d1)                        0.16       2.80 f
+  U1877/ZN (nd03d1)                        0.25       3.05 r
+  U6912/ZN (nr02d1)                        0.16       3.21 f
+  U4106/ZN (inv0d0)                        0.31       3.52 r
+  U6914/ZN (nd02d1)                        0.18       3.70 f
+  U6924/ZN (nd02d2)                        0.15       3.85 r
+  U6925/ZN (inv0d1)                        0.07       3.92 f
+  U6926/CO (cg01d1)                        0.32       4.25 f
+  U6927/ZN (inv0d1)                        0.12       4.37 r
+  U6928/CO (cg01d1)                        0.30       4.67 r
+  U6929/CO (cg01d1)                        0.32       4.99 r
+  U6930/CO (cg01d1)                        0.33       5.31 r
+  U6931/ZN (inv0d1)                        0.08       5.39 f
+  U6932/CO (cg01d1)                        0.32       5.72 f
+  U6933/CO (cg01d1)                        0.34       6.06 f
+  U6934/CO (cg01d1)                        0.35       6.41 f
+  U6935/ZN (nd12d1)                        0.15       6.56 r
+  U6937/ZN (nd02d2)                        0.11       6.67 f
+  U6938/ZN (nd12d1)                        0.11       6.78 r
+  U2488/ZN (nd02d1)                        0.16       6.94 f
+  U6939/CO (cg01d1)                        0.35       7.29 f
+  U6940/CO (cg01d1)                        0.34       7.63 f
+  U4142/ZN (nd12d0)                        0.22       7.85 r
+  U2529/ZN (nd12d0)                        0.27       8.12 f
+  U6941/ZN (nd12d1)                        0.19       8.31 r
+  U6943/ZN (nd02d2)                        0.11       8.42 f
+  U6944/CO (cg01d1)                        0.34       8.75 f
+  U6945/ZN (nd12d1)                        0.12       8.88 r
+  U2558/ZN (nd02d0)                        0.24       9.11 f
+  U6946/ZN (nd12d1)                        0.19       9.31 r
+  U6948/ZN (nd02d2)                        0.11       9.42 f
+  U6949/CO (cg01d1)                        0.33       9.75 f
+  U6950/ZN (oaim21d1)                      0.16       9.91 r
+  U2616/ZN (nd02d1)                        0.18      10.09 f
+  U6951/ZN (nd12d1)                        0.14      10.23 r
+  U6952/ZN (nd02d1)                        0.16      10.38 f
+  U2653/CO (cg01d0)                        0.37      10.75 f
+  U6953/ZN (oaim21d1)                      0.17      10.93 r
+  U6955/ZN (nd02d1)                        0.18      11.10 f
+  U2703/Z (xr03d1)                         0.41      11.52 r
+  U4184/ZN (inv0d0)                        0.17      11.69 f
+  U7426/ZN (oaim21d1)                      0.24      11.93 f
+  U7428/ZN (nd02d1)                        0.19      12.12 r
+  U7429/ZN (nd12d1)                        0.12      12.24 f
+  U7430/ZN (nd02d1)                        0.19      12.43 r
+  U7431/CO (cg01d1)                        0.33      12.76 r
+  U7432/CO (cg01d1)                        0.32      13.08 r
+  U7433/CO (cg01d1)                        0.31      13.40 r
+  U7434/CO (cg01d1)                        0.31      13.71 r
+  U2866/CO (cg01d0)                        0.42      14.13 r
+  U7435/CO (cg01d1)                        0.36      14.49 r
+  U2830/CO (cg01d0)                        0.44      14.93 r
+  U2871/CO (cg01d0)                        0.48      15.41 r
+  U7436/CO (cg01d1)                        0.37      15.78 r
+  U7437/CO (cg01d1)                        0.32      16.10 r
+  U2972/ZN (nd02d0)                        0.17      16.27 f
+  U7439/ZN (nd12d1)                        0.19      16.45 r
+  U7440/ZN (nd12d1)                        0.12      16.57 f
+  U7441/ZN (nd02d1)                        0.19      16.76 r
+  U7617/Z (xr03d2)                         0.38      17.13 f
+  U7618/ZN (inv0d1)                        0.15      17.28 r
+  U3026/ZN (nd12d0)                        0.29      17.57 r
+  U7950/ZN (nd02d1)                        0.15      17.71 f
+  U7951/ZN (nd02d1)                        0.21      17.92 r
+  U7952/ZN (nd12d1)                        0.12      18.04 f
+  U4244/ZN (nd02d1)                        0.19      18.23 r
+  U7954/CO (cg01d1)                        0.33      18.56 r
+  U7955/CO (cg01d1)                        0.32      18.88 r
+  U7956/CO (cg01d1)                        0.32      19.20 r
+  U7957/CO (cg01d1)                        0.32      19.52 r
+  U7958/CO (cg01d1)                        0.32      19.85 r
+  U7959/ZN (nd02d1)                        0.13      19.97 f
+  U1481/ZN (nd12d1)                        0.17      20.14 r
+  U1477/ZN (nd12d1)                        0.12      20.26 f
+  U812/ZN (nd02d1)                         0.19      20.44 r
+  U1466/Z (xr03d1)                         0.38      20.83 f
+  U8067/ZN (inv0d2)                        0.14      20.97 r
+  U8074/ZN (nd02d0)                        0.23      21.20 f
+  U8076/ZN (aon211d1)                      0.34      21.54 r
+  U8540/ZN (nd12d1)                        0.27      21.81 r
+  U8541/CO (cg01d1)                        0.32      22.13 r
+  U8542/CO (cg01d1)                        0.32      22.45 r
+  U9015/CO (cg01d1)                        0.32      22.77 r
+  U788/Z (xr03d1)                          0.36      23.13 r
+  U1384/ZN (inv0d1)                        0.08      23.22 f
+  U9103/ZN (nd02d1)                        0.18      23.39 r
+  U1294/ZN (inv0d1)                        0.09      23.49 f
+  U9196/Z (ora21d1)                        0.36      23.85 f
+  U9197/ZN (inv0d1)                        0.12      23.97 r
+  U1275/ZN (nd02d1)                        0.11      24.08 f
+  U1274/ZN (nd02d1)                        0.15      24.23 r
+  U9291/ZN (xn02d7)                        0.69      24.92 r
+  U10445/ZN (invbd7)                       0.24      25.16 f
+  U4291/ZN (nd02d1)                        0.29      25.44 r
+  U10545/ZN (nd02d1)                       0.15      25.59 f
+  U2323/Z (an02d0)                         0.23      25.82 f
+  U1246/ZN (nd12d1)                        0.28      26.10 f
+  U1242/Z (buffd7)                         0.32      26.42 f
+  U11615/ZN (nd02d0)                       0.17      26.59 r
+  U11617/ZN (nd02d0)                       0.21      26.80 f
+  U11618/ZN (xn02d1)                       0.42      27.22 r
+  U3541/ZN (nd02d0)                        0.23      27.45 f
+  U11621/CO (cg01d1)                       0.45      27.89 f
+  U11622/CO (cg01d1)                       0.34      28.24 f
+  U11623/CO (cg01d1)                       0.34      28.58 f
+  U11624/CO (cg01d1)                       0.34      28.92 f
+  U11625/CO (cg01d1)                       0.34      29.27 f
+  U11626/CO (cg01d1)                       0.34      29.61 f
+  U11627/CO (cg01d1)                       0.34      29.96 f
+  U11628/CO (cg01d1)                       0.34      30.30 f
+  U3547/CO (cg01d0)                        0.34      30.64 f
+  U3551/CO (cg01d0)                        0.35      30.99 f
+  U2006/CO (cg01d1)                        0.34      31.33 f
+  U2005/CO (cg01d1)                        0.36      31.69 f
+  U11631/CO (cg01d1)                       0.40      32.08 f
+  U3557/CO (cg01d0)                        0.34      32.42 f
+  U11632/CO (cg01d1)                       0.36      32.78 f
+  U11636/CO (cg01d1)                       0.41      33.19 f
+  U11640/CO (cg01d1)                       0.41      33.60 f
+  U11641/CO (cg01d1)                       0.37      33.97 f
+  U11645/CO (cg01d1)                       0.40      34.37 f
+  U1026/CO (cg01d1)                        0.34      34.71 f
+  U1019/ZN (nd02d1)                        0.21      34.91 r
+  U11650/ZN (nd12d1)                       0.12      35.03 f
+  U1000/ZN (nd02d1)                        0.21      35.24 r
+  U11651/ZN (oaim22d1)                     0.19      35.43 f
+  U11652/CO (cg01d1)                       0.37      35.80 f
+  U3533/ZN (mi02d1)                        0.50      36.30 r
+  U11654/CO (cg01d1)                       0.31      36.60 r
+  U702/CO (cg01d1)                         0.32      36.92 r
+  U977/CO (cg01d1)                         0.32      37.25 r
+  U2385/ZN (inv0d1)                        0.10      37.35 f
+  U4/ZN (xn02d1)                           0.48      37.83 r
+  U11903/ZN (nr02d1)                       0.15      37.98 f
+  U11904/ZN (nr02d2)                       0.18      38.16 r
+  U1985/ZN (nr02d2)                        0.10      38.26 f
+  U11905/Z (buffd7)                        0.26      38.52 f
+  U695/ZN (nr02d0)                         0.32      38.84 r
+  U12040/Z (xr02d1)                        0.50      39.34 f
+  r_reg[26]/D (dfcrq1)                     0.00      39.34 f
+  data arrival time                                  39.34
 
   clock clk (rise edge)                   40.00      40.00
   clock network delay (ideal)              0.00      40.00
   clock uncertainty                       -0.50      39.50
-  r_reg[12]/CP (dfcrq1)                    0.00      39.50 r
-  library setup time                      -0.05      39.45
-  data required time                                 39.45
+  r_reg[26]/CP (dfcrq1)                    0.00      39.50 r
+  library setup time                      -0.16      39.34
+  data required time                                 39.34
   -----------------------------------------------------------
-  data required time                                 39.45
-  data arrival time                                 -26.31
+  data required time                                 39.34
+  data arrival time                                 -39.34
   -----------------------------------------------------------
-  slack (MET)                                        13.14
+  slack (MET)                                         0.00
 
 
-  Startpoint: mu_reg_reg[5]
+  Startpoint: mu_reg_reg[23]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: r_reg[11] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  barrett_synth_wrap 280000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  mu_reg_reg[23]/CP (dfcrq1)               0.00       0.00 r
+  mu_reg_reg[23]/Q (dfcrq1)                0.60       0.60 f
+  U4511/ZN (inv0d2)                        0.20       0.80 r
+  U3612/ZN (invbd2)                        0.37       1.17 f
+  U407/ZN (xn02d1)                         0.74       1.91 r
+  U4513/ZN (nr02d1)                        0.19       2.10 f
+  U4514/ZN (invbd2)                        0.22       2.32 r
+  U4282/ZN (invbd2)                        0.39       2.71 f
+  U5450/ZN (nd02d1)                        0.24       2.95 r
+  U4123/ZN (nd03d1)                        0.22       3.17 f
+  U5453/Z (ora21d1)                        0.38       3.55 f
+  U5454/ZN (inv0d0)                        0.31       3.86 r
+  U5455/ZN (nd03d1)                        0.24       4.10 f
+  U5456/ZN (nd02d0)                        0.21       4.31 r
+  U5457/ZN (nd02d0)                        0.24       4.55 f
+  U5458/CO (cg01d1)                        0.38       4.93 f
+  U5459/CO (cg01d1)                        0.34       5.27 f
+  U5460/ZN (inv0d0)                        0.29       5.56 r
+  U5461/CO (cg01d1)                        0.36       5.92 r
+  U5462/CO (cg01d1)                        0.32       6.24 r
+  U5463/CO (cg01d1)                        0.32       6.56 r
+  U5464/CO (cg01d1)                        0.32       6.88 r
+  U5465/CO (cg01d1)                        0.32       7.20 r
+  U5466/CO (cg01d1)                        0.32       7.52 r
+  U5467/CO (cg01d1)                        0.32       7.84 r
+  U5468/CO (cg01d1)                        0.32       8.16 r
+  U5469/CO (cg01d1)                        0.32       8.48 r
+  U5470/CO (cg01d1)                        0.32       8.80 r
+  U2594/CO (cg01d0)                        0.44       9.24 r
+  U5471/CO (cg01d1)                        0.37       9.61 r
+  U5472/CO (cg01d1)                        0.32       9.93 r
+  U2659/CO (cg01d0)                        0.44      10.37 r
+  U5473/CO (cg01d1)                        0.37      10.74 r
+  U5474/CO (cg01d1)                        0.32      11.06 r
+  U2660/CO (cg01d0)                        0.44      11.50 r
+  U5475/CO (cg01d1)                        0.37      11.86 r
+  U5476/CO (cg01d1)                        0.32      12.18 r
+  U2748/CO (cg01d0)                        0.44      12.62 r
+  U5477/CO (cg01d1)                        0.37      12.99 r
+  U5478/CO (cg01d1)                        0.32      13.31 r
+  U1709/Z (xr03d1)                         0.37      13.68 f
+  U5562/ZN (inv0d0)                        0.36      14.04 r
+  U5756/CO (cg01d1)                        0.38      14.41 r
+  U1671/Z (xr03d1)                         0.37      14.78 f
+  U5845/ZN (inv0d0)                        0.35      15.13 r
+  U6140/CO (cg01d1)                        0.35      15.48 r
+  U1633/Z (xr03d1)                         0.36      15.84 f
+  U6216/ZN (inv0d0)                        0.35      16.19 r
+  U6541/CO (cg01d1)                        0.35      16.54 r
+  U1596/Z (xr03d1)                         0.39      16.93 f
+  U168/ZN (inv0d0)                         0.30      17.23 r
+  U6978/ZN (oaim21d1)                      0.26      17.49 r
+  U2976/ZN (nd02d1)                        0.17      17.66 f
+  U646/ZN (nd12d0)                         0.25      17.91 r
+  U1557/ZN (nd02d1)                        0.20      18.11 f
+  U6979/CO (cg01d1)                        0.35      18.47 f
+  U6980/CO (cg01d1)                        0.34      18.81 f
+  U6981/CO (cg01d1)                        0.34      19.16 f
+  U1527/Z (xr03d1)                         0.33      19.48 f
+  U7064/ZN (inv0d1)                        0.17      19.65 r
+  U7071/ZN (nr02d1)                        0.11      19.76 f
+  U1506/ZN (nd12d1)                        0.20      19.96 f
+  U817/ZN (nd02d1)                         0.19      20.14 r
+  U1489/Z (xr03d1)                         0.38      20.53 f
+  U7546/ZN (inv0d1)                        0.17      20.69 r
+  U809/ZN (nd12d1)                         0.20      20.89 r
+  U804/ZN (nd02d1)                         0.13      21.02 f
+  U7961/ZN (nd02d2)                        0.14      21.15 r
+  U803/ZN (nd12d1)                         0.12      21.27 f
+  U7962/ZN (nd02d2)                        0.12      21.39 r
+  U8550/CO (cg01d1)                        0.31      21.71 r
+  U9018/ZN (inv0d1)                        0.08      21.79 f
+  U2305/CO (cg01d1)                        0.33      22.11 f
+  U9114/ZN (inv0d1)                        0.12      22.24 r
+  U9115/CO (cg01d1)                        0.30      22.54 r
+  U9282/ZN (inv0d1)                        0.10      22.64 f
+  U9283/ZN (nd02d2)                        0.10      22.74 r
+  U1308/ZN (nd02d1)                        0.14      22.88 f
+  U9286/ZN (inv0d0)                        0.32      23.20 r
+  U9287/ZN (nr02d1)                        0.17      23.37 f
+  U10258/ZN (inv0d1)                       0.18      23.55 r
+  U1283/ZN (nd02d1)                        0.13      23.68 f
+  U10259/ZN (nr02d1)                       0.20      23.88 r
+  U10260/ZN (nd12d1)                       0.15      24.03 f
+  U1270/ZN (nd02d1)                        0.21      24.24 r
+  U1266/ZN (mi02d4)                        0.69      24.93 r
+  U10470/ZN (invbd2)                       0.33      25.26 f
+  U10471/ZN (nd12d1)                       0.42      25.69 f
+  U10546/ZN (nd12d1)                       0.26      25.95 f
+  U1246/ZN (nd12d1)                        0.22      26.17 r
+  U1242/Z (buffd7)                         0.29      26.46 r
+  U11532/ZN (nd02d0)                       0.16      26.62 f
+  U3497/ZN (nd03d0)                        0.32      26.94 r
+  U11533/ZN (nd03d1)                       0.26      27.20 f
+  U3500/CO (cg01d0)                        0.43      27.62 f
+  U3502/CO (cg01d0)                        0.37      28.00 f
+  U3506/CO (cg01d0)                        0.37      28.37 f
+  U3510/CO (cg01d0)                        0.37      28.74 f
+  U3516/CO (cg01d0)                        0.37      29.11 f
+  U3517/CO (cg01d0)                        0.37      29.48 f
+  U11560/CO (cg01d1)                       0.36      29.83 f
+  U11561/CO (cg01d1)                       0.34      30.18 f
+  U3521/CO (cg01d0)                        0.36      30.54 f
+  U11562/CO (cg01d1)                       0.36      30.89 f
+  U11563/CO (cg01d1)                       0.34      31.24 f
+  U1994/CO (cg01d1)                        0.36      31.60 f
+  u_dut/intadd_388/U5/CO (ad01d1)          0.58      32.18 f
+  u_dut/intadd_388/U4/CO (ad01d0)          0.46      32.64 f
+  u_dut/intadd_388/U3/CO (ad01d1)          0.44      33.08 f
+  u_dut/intadd_388/U2/CO (ad01d1)          0.47      33.55 f
+  U11221/CO (cg01d1)                       0.41      33.96 f
+  U1025/ZN (aoi21d1)                       0.50      34.47 r
+  U3530/ZN (oai21d1)                       0.23      34.70 f
+  U8/Z (aor21d1)                           0.47      35.17 f
+  U11447/ZN (inv0d0)                       0.35      35.52 r
+  U11448/ZN (aoi22d1)                      0.15      35.67 f
+  U11449/Z (xr03d2)                        0.32      35.99 f
+  U11812/ZN (inv0d0)                       0.36      36.34 r
+  U11813/Z (xr03d2)                        0.55      36.89 r
+  U11814/ZN (inv0d1)                       0.13      37.02 f
+  U11815/ZN (nd02d2)                       0.11      37.13 r
+  U11897/ZN (nd02d2)                       0.08      37.21 f
+  U11900/ZN (aoi22d1)                      0.33      37.54 r
+  U971/ZN (nd02d1)                         0.18      37.71 f
+  U11902/ZN (aoi22d1)                      0.28      37.99 r
+  U11904/ZN (nr02d2)                       0.09      38.08 f
+  U1985/ZN (nr02d2)                        0.21      38.29 r
+  U11905/Z (buffd7)                        0.26      38.55 r
+  U2384/ZN (inv0d7)                        0.14      38.69 f
+  U12015/ZN (oai211d1)                     0.16      38.85 r
+  U12016/Z (xr02d1)                        0.49      39.34 f
+  r_reg[11]/D (dfcrq1)                     0.00      39.34 f
+  data arrival time                                  39.34
+
+  clock clk (rise edge)                   40.00      40.00
+  clock network delay (ideal)              0.00      40.00
+  clock uncertainty                       -0.50      39.50
+  r_reg[11]/CP (dfcrq1)                    0.00      39.50 r
+  library setup time                      -0.16      39.34
+  data required time                                 39.34
+  -----------------------------------------------------------
+  data required time                                 39.34
+  data arrival time                                 -39.34
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: mu_reg_reg[23]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: r_reg[5] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  barrett_synth_wrap 280000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  mu_reg_reg[23]/CP (dfcrq1)               0.00       0.00 r
+  mu_reg_reg[23]/Q (dfcrq1)                0.60       0.60 f
+  U4511/ZN (inv0d2)                        0.20       0.80 r
+  U3612/ZN (invbd2)                        0.37       1.17 f
+  U407/ZN (xn02d1)                         0.74       1.91 r
+  U4513/ZN (nr02d1)                        0.19       2.10 f
+  U4514/ZN (invbd2)                        0.22       2.32 r
+  U4282/ZN (invbd2)                        0.39       2.71 f
+  U5450/ZN (nd02d1)                        0.24       2.95 r
+  U4123/ZN (nd03d1)                        0.22       3.17 f
+  U5453/Z (ora21d1)                        0.38       3.55 f
+  U5454/ZN (inv0d0)                        0.31       3.86 r
+  U5455/ZN (nd03d1)                        0.24       4.10 f
+  U5456/ZN (nd02d0)                        0.21       4.31 r
+  U5457/ZN (nd02d0)                        0.24       4.55 f
+  U5458/CO (cg01d1)                        0.38       4.93 f
+  U5459/CO (cg01d1)                        0.34       5.27 f
+  U5460/ZN (inv0d0)                        0.29       5.56 r
+  U5461/CO (cg01d1)                        0.36       5.92 r
+  U5462/CO (cg01d1)                        0.32       6.24 r
+  U5463/CO (cg01d1)                        0.32       6.56 r
+  U5464/CO (cg01d1)                        0.32       6.88 r
+  U5465/CO (cg01d1)                        0.32       7.20 r
+  U5466/CO (cg01d1)                        0.32       7.52 r
+  U5467/CO (cg01d1)                        0.32       7.84 r
+  U5468/CO (cg01d1)                        0.32       8.16 r
+  U5469/CO (cg01d1)                        0.32       8.48 r
+  U5470/CO (cg01d1)                        0.32       8.80 r
+  U2594/CO (cg01d0)                        0.44       9.24 r
+  U5471/CO (cg01d1)                        0.37       9.61 r
+  U5472/CO (cg01d1)                        0.32       9.93 r
+  U2659/CO (cg01d0)                        0.44      10.37 r
+  U5473/CO (cg01d1)                        0.37      10.74 r
+  U5474/CO (cg01d1)                        0.32      11.06 r
+  U2660/CO (cg01d0)                        0.44      11.50 r
+  U5475/CO (cg01d1)                        0.37      11.86 r
+  U5476/CO (cg01d1)                        0.32      12.18 r
+  U2748/CO (cg01d0)                        0.44      12.62 r
+  U5477/CO (cg01d1)                        0.37      12.99 r
+  U5478/CO (cg01d1)                        0.32      13.31 r
+  U1709/Z (xr03d1)                         0.37      13.68 f
+  U5562/ZN (inv0d0)                        0.36      14.04 r
+  U5756/CO (cg01d1)                        0.38      14.41 r
+  U1671/Z (xr03d1)                         0.37      14.78 f
+  U5845/ZN (inv0d0)                        0.35      15.13 r
+  U6140/CO (cg01d1)                        0.35      15.48 r
+  U1633/Z (xr03d1)                         0.36      15.84 f
+  U6216/ZN (inv0d0)                        0.35      16.19 r
+  U6541/CO (cg01d1)                        0.35      16.54 r
+  U1596/Z (xr03d1)                         0.39      16.93 f
+  U168/ZN (inv0d0)                         0.30      17.23 r
+  U6978/ZN (oaim21d1)                      0.26      17.49 r
+  U2976/ZN (nd02d1)                        0.17      17.66 f
+  U646/ZN (nd12d0)                         0.25      17.91 r
+  U1557/ZN (nd02d1)                        0.20      18.11 f
+  U6979/CO (cg01d1)                        0.35      18.47 f
+  U6980/CO (cg01d1)                        0.34      18.81 f
+  U6981/CO (cg01d1)                        0.34      19.16 f
+  U1527/Z (xr03d1)                         0.33      19.48 f
+  U7064/ZN (inv0d1)                        0.17      19.65 r
+  U7071/ZN (nr02d1)                        0.11      19.76 f
+  U1506/ZN (nd12d1)                        0.20      19.96 f
+  U817/ZN (nd02d1)                         0.19      20.14 r
+  U1489/Z (xr03d1)                         0.38      20.53 f
+  U7546/ZN (inv0d1)                        0.17      20.69 r
+  U809/ZN (nd12d1)                         0.20      20.89 r
+  U804/ZN (nd02d1)                         0.13      21.02 f
+  U7961/ZN (nd02d2)                        0.14      21.15 r
+  U803/ZN (nd12d1)                         0.12      21.27 f
+  U7962/ZN (nd02d2)                        0.12      21.39 r
+  U8550/CO (cg01d1)                        0.31      21.71 r
+  U9018/ZN (inv0d1)                        0.08      21.79 f
+  U2305/CO (cg01d1)                        0.33      22.11 f
+  U9114/ZN (inv0d1)                        0.12      22.24 r
+  U9115/CO (cg01d1)                        0.30      22.54 r
+  U9282/ZN (inv0d1)                        0.10      22.64 f
+  U9283/ZN (nd02d2)                        0.10      22.74 r
+  U1308/ZN (nd02d1)                        0.14      22.88 f
+  U9286/ZN (inv0d0)                        0.32      23.20 r
+  U9287/ZN (nr02d1)                        0.17      23.37 f
+  U10258/ZN (inv0d1)                       0.18      23.55 r
+  U1283/ZN (nd02d1)                        0.13      23.68 f
+  U10259/ZN (nr02d1)                       0.20      23.88 r
+  U10260/ZN (nd12d1)                       0.15      24.03 f
+  U1270/ZN (nd02d1)                        0.21      24.24 r
+  U1266/ZN (mi02d4)                        0.69      24.93 r
+  U10470/ZN (invbd2)                       0.33      25.26 f
+  U10471/ZN (nd12d1)                       0.42      25.69 f
+  U10546/ZN (nd12d1)                       0.26      25.95 f
+  U1246/ZN (nd12d1)                        0.22      26.17 r
+  U1242/Z (buffd7)                         0.29      26.46 r
+  U11532/ZN (nd02d0)                       0.16      26.62 f
+  U3497/ZN (nd03d0)                        0.32      26.94 r
+  U11533/ZN (nd03d1)                       0.26      27.20 f
+  U3500/CO (cg01d0)                        0.43      27.62 f
+  U3502/CO (cg01d0)                        0.37      28.00 f
+  U3506/CO (cg01d0)                        0.37      28.37 f
+  U3510/CO (cg01d0)                        0.37      28.74 f
+  U3516/CO (cg01d0)                        0.37      29.11 f
+  U3517/CO (cg01d0)                        0.37      29.48 f
+  U11560/CO (cg01d1)                       0.36      29.83 f
+  U11561/CO (cg01d1)                       0.34      30.18 f
+  U3521/CO (cg01d0)                        0.36      30.54 f
+  U11562/CO (cg01d1)                       0.36      30.89 f
+  U11563/CO (cg01d1)                       0.34      31.24 f
+  U1994/CO (cg01d1)                        0.36      31.60 f
+  u_dut/intadd_388/U5/CO (ad01d1)          0.58      32.18 f
+  u_dut/intadd_388/U4/CO (ad01d0)          0.46      32.64 f
+  u_dut/intadd_388/U3/CO (ad01d1)          0.44      33.08 f
+  u_dut/intadd_388/U2/CO (ad01d1)          0.47      33.55 f
+  U11221/CO (cg01d1)                       0.41      33.96 f
+  U1025/ZN (aoi21d1)                       0.50      34.47 r
+  U3530/ZN (oai21d1)                       0.23      34.70 f
+  U8/Z (aor21d1)                           0.47      35.17 f
+  U11447/ZN (inv0d0)                       0.35      35.52 r
+  U11448/ZN (aoi22d1)                      0.15      35.67 f
+  U11449/Z (xr03d2)                        0.32      35.99 f
+  U11812/ZN (inv0d0)                       0.36      36.34 r
+  U11813/Z (xr03d2)                        0.55      36.89 r
+  U11814/ZN (inv0d1)                       0.13      37.02 f
+  U11815/ZN (nd02d2)                       0.11      37.13 r
+  U11897/ZN (nd02d2)                       0.08      37.21 f
+  U11900/ZN (aoi22d1)                      0.33      37.54 r
+  U971/ZN (nd02d1)                         0.18      37.71 f
+  U11902/ZN (aoi22d1)                      0.28      37.99 r
+  U11904/ZN (nr02d2)                       0.09      38.08 f
+  U1985/ZN (nr02d2)                        0.21      38.29 r
+  U11905/Z (buffd7)                        0.26      38.55 r
+  U2384/ZN (inv0d7)                        0.14      38.69 f
+  U12007/ZN (oai211d1)                     0.16      38.85 r
+  U12008/Z (xr02d1)                        0.48      39.33 f
+  r_reg[5]/D (dfcrq1)                      0.00      39.33 f
+  data arrival time                                  39.33
+
+  clock clk (rise edge)                   40.00      40.00
+  clock network delay (ideal)              0.00      40.00
+  clock uncertainty                       -0.50      39.50
+  r_reg[5]/CP (dfcrq1)                     0.00      39.50 r
+  library setup time                      -0.16      39.34
+  data required time                                 39.34
+  -----------------------------------------------------------
+  data required time                                 39.34
+  data arrival time                                 -39.33
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+  Startpoint: mu_reg_reg[23]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: r_reg[17] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  barrett_synth_wrap 280000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  mu_reg_reg[23]/CP (dfcrq1)               0.00       0.00 r
+  mu_reg_reg[23]/Q (dfcrq1)                0.60       0.60 f
+  U4511/ZN (inv0d2)                        0.20       0.80 r
+  U3612/ZN (invbd2)                        0.37       1.17 f
+  U407/ZN (xn02d1)                         0.74       1.91 r
+  U4513/ZN (nr02d1)                        0.19       2.10 f
+  U4514/ZN (invbd2)                        0.22       2.32 r
+  U4282/ZN (invbd2)                        0.39       2.71 f
+  U5450/ZN (nd02d1)                        0.24       2.95 r
+  U4123/ZN (nd03d1)                        0.22       3.17 f
+  U5453/Z (ora21d1)                        0.38       3.55 f
+  U5454/ZN (inv0d0)                        0.31       3.86 r
+  U5455/ZN (nd03d1)                        0.24       4.10 f
+  U5456/ZN (nd02d0)                        0.21       4.31 r
+  U5457/ZN (nd02d0)                        0.24       4.55 f
+  U5458/CO (cg01d1)                        0.38       4.93 f
+  U5459/CO (cg01d1)                        0.34       5.27 f
+  U5460/ZN (inv0d0)                        0.29       5.56 r
+  U5461/CO (cg01d1)                        0.36       5.92 r
+  U5462/CO (cg01d1)                        0.32       6.24 r
+  U5463/CO (cg01d1)                        0.32       6.56 r
+  U5464/CO (cg01d1)                        0.32       6.88 r
+  U5465/CO (cg01d1)                        0.32       7.20 r
+  U5466/CO (cg01d1)                        0.32       7.52 r
+  U5467/CO (cg01d1)                        0.32       7.84 r
+  U5468/CO (cg01d1)                        0.32       8.16 r
+  U5469/CO (cg01d1)                        0.32       8.48 r
+  U5470/CO (cg01d1)                        0.32       8.80 r
+  U2594/CO (cg01d0)                        0.44       9.24 r
+  U5471/CO (cg01d1)                        0.37       9.61 r
+  U5472/CO (cg01d1)                        0.32       9.93 r
+  U2659/CO (cg01d0)                        0.44      10.37 r
+  U5473/CO (cg01d1)                        0.37      10.74 r
+  U5474/CO (cg01d1)                        0.32      11.06 r
+  U2660/CO (cg01d0)                        0.44      11.50 r
+  U5475/CO (cg01d1)                        0.37      11.86 r
+  U5476/CO (cg01d1)                        0.32      12.18 r
+  U2748/CO (cg01d0)                        0.44      12.62 r
+  U5477/CO (cg01d1)                        0.37      12.99 r
+  U5478/CO (cg01d1)                        0.32      13.31 r
+  U1709/Z (xr03d1)                         0.37      13.68 f
+  U5562/ZN (inv0d0)                        0.36      14.04 r
+  U5756/CO (cg01d1)                        0.38      14.41 r
+  U1671/Z (xr03d1)                         0.37      14.78 f
+  U5845/ZN (inv0d0)                        0.35      15.13 r
+  U6140/CO (cg01d1)                        0.35      15.48 r
+  U1633/Z (xr03d1)                         0.36      15.84 f
+  U6216/ZN (inv0d0)                        0.35      16.19 r
+  U6541/CO (cg01d1)                        0.35      16.54 r
+  U1596/Z (xr03d1)                         0.39      16.93 f
+  U168/ZN (inv0d0)                         0.30      17.23 r
+  U6978/ZN (oaim21d1)                      0.26      17.49 r
+  U2976/ZN (nd02d1)                        0.17      17.66 f
+  U646/ZN (nd12d0)                         0.25      17.91 r
+  U1557/ZN (nd02d1)                        0.20      18.11 f
+  U6979/CO (cg01d1)                        0.35      18.47 f
+  U6980/CO (cg01d1)                        0.34      18.81 f
+  U6981/CO (cg01d1)                        0.34      19.16 f
+  U1527/Z (xr03d1)                         0.33      19.48 f
+  U7064/ZN (inv0d1)                        0.17      19.65 r
+  U7071/ZN (nr02d1)                        0.11      19.76 f
+  U1506/ZN (nd12d1)                        0.20      19.96 f
+  U817/ZN (nd02d1)                         0.19      20.14 r
+  U1489/Z (xr03d1)                         0.38      20.53 f
+  U7546/ZN (inv0d1)                        0.17      20.69 r
+  U809/ZN (nd12d1)                         0.20      20.89 r
+  U804/ZN (nd02d1)                         0.13      21.02 f
+  U7961/ZN (nd02d2)                        0.14      21.15 r
+  U803/ZN (nd12d1)                         0.12      21.27 f
+  U7962/ZN (nd02d2)                        0.12      21.39 r
+  U8550/CO (cg01d1)                        0.31      21.71 r
+  U9018/ZN (inv0d1)                        0.08      21.79 f
+  U2305/CO (cg01d1)                        0.33      22.11 f
+  U9114/ZN (inv0d1)                        0.12      22.24 r
+  U9115/CO (cg01d1)                        0.30      22.54 r
+  U9282/ZN (inv0d1)                        0.10      22.64 f
+  U9283/ZN (nd02d2)                        0.10      22.74 r
+  U1308/ZN (nd02d1)                        0.14      22.88 f
+  U9286/ZN (inv0d0)                        0.32      23.20 r
+  U9287/ZN (nr02d1)                        0.17      23.37 f
+  U10258/ZN (inv0d1)                       0.18      23.55 r
+  U1283/ZN (nd02d1)                        0.13      23.68 f
+  U10259/ZN (nr02d1)                       0.20      23.88 r
+  U10260/ZN (nd12d1)                       0.15      24.03 f
+  U1270/ZN (nd02d1)                        0.21      24.24 r
+  U1266/ZN (mi02d4)                        0.69      24.93 r
+  U10470/ZN (invbd2)                       0.33      25.26 f
+  U10471/ZN (nd12d1)                       0.42      25.69 f
+  U10546/ZN (nd12d1)                       0.26      25.95 f
+  U1246/ZN (nd12d1)                        0.22      26.17 r
+  U1242/Z (buffd7)                         0.29      26.46 r
+  U11532/ZN (nd02d0)                       0.16      26.62 f
+  U3497/ZN (nd03d0)                        0.32      26.94 r
+  U11533/ZN (nd03d1)                       0.26      27.20 f
+  U3500/CO (cg01d0)                        0.43      27.62 f
+  U3502/CO (cg01d0)                        0.37      28.00 f
+  U3506/CO (cg01d0)                        0.37      28.37 f
+  U3510/CO (cg01d0)                        0.37      28.74 f
+  U3516/CO (cg01d0)                        0.37      29.11 f
+  U3517/CO (cg01d0)                        0.37      29.48 f
+  U11560/CO (cg01d1)                       0.36      29.83 f
+  U11561/CO (cg01d1)                       0.34      30.18 f
+  U3521/CO (cg01d0)                        0.36      30.54 f
+  U11562/CO (cg01d1)                       0.36      30.89 f
+  U11563/CO (cg01d1)                       0.34      31.24 f
+  U1994/CO (cg01d1)                        0.36      31.60 f
+  u_dut/intadd_388/U5/CO (ad01d1)          0.58      32.18 f
+  u_dut/intadd_388/U4/CO (ad01d0)          0.46      32.64 f
+  u_dut/intadd_388/U3/CO (ad01d1)          0.44      33.08 f
+  u_dut/intadd_388/U2/CO (ad01d1)          0.47      33.55 f
+  U11221/CO (cg01d1)                       0.41      33.96 f
+  U1025/ZN (aoi21d1)                       0.50      34.47 r
+  U3530/ZN (oai21d1)                       0.23      34.70 f
+  U8/Z (aor21d1)                           0.47      35.17 f
+  U11447/ZN (inv0d0)                       0.35      35.52 r
+  U11448/ZN (aoi22d1)                      0.15      35.67 f
+  U11449/Z (xr03d2)                        0.32      35.99 f
+  U11812/ZN (inv0d0)                       0.36      36.34 r
+  U11813/Z (xr03d2)                        0.55      36.89 r
+  U11814/ZN (inv0d1)                       0.13      37.02 f
+  U11815/ZN (nd02d2)                       0.11      37.13 r
+  U11897/ZN (nd02d2)                       0.08      37.21 f
+  U11900/ZN (aoi22d1)                      0.33      37.54 r
+  U971/ZN (nd02d1)                         0.18      37.71 f
+  U11902/ZN (aoi22d1)                      0.28      37.99 r
+  U11904/ZN (nr02d2)                       0.09      38.08 f
+  U1985/ZN (nr02d2)                        0.21      38.29 r
+  U11905/Z (buffd7)                        0.26      38.55 r
+  U2384/ZN (inv0d7)                        0.14      38.69 f
+  U12024/ZN (oai211d1)                     0.16      38.85 r
+  U12025/Z (xr02d1)                        0.48      39.33 f
+  r_reg[17]/D (dfcrq1)                     0.00      39.33 f
+  data arrival time                                  39.33
+
+  clock clk (rise edge)                   40.00      40.00
+  clock network delay (ideal)              0.00      40.00
+  clock uncertainty                       -0.50      39.50
+  r_reg[17]/CP (dfcrq1)                    0.00      39.50 r
+  library setup time                      -0.16      39.34
+  data required time                                 39.34
+  -----------------------------------------------------------
+  data required time                                 39.34
+  data arrival time                                 -39.33
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: mu_reg_reg[23]
               (rising edge-triggered flip-flop clocked by clk)
   Endpoint: r_reg[7] (rising edge-triggered flip-flop clocked by clk)
   Path Group: clk
@@ -200,716 +681,157 @@ Wire Load Model Mode: top
 
   Des/Clust/Port     Wire Load Model       Library
   ------------------------------------------------
-  barrett_synth_wrap 280000                tsl18fs120_scl_ff
+  barrett_synth_wrap 280000                tsl18fs120_scl_ss
 
   Point                                    Incr       Path
   -----------------------------------------------------------
   clock clk (rise edge)                    0.00       0.00
   clock network delay (ideal)              0.00       0.00
-  mu_reg_reg[5]/CP (dfcrq1)                0.00       0.00 r
-  mu_reg_reg[5]/Q (dfcrq1)                 0.41       0.41 r
-  u_dut/mu[5] (Barrett_reminder)           0.00       0.41 r
-  u_dut/U1067/Z (buffd1)                   0.47       0.88 r
-  u_dut/U54/ZN (inv0d7)                    0.42       1.30 f
-  u_dut/U96/Z (buffd3)                     0.43       1.72 f
-  u_dut/U1069/Z (buffd1)                   0.35       2.08 f
-  u_dut/U1070/ZN (aoi22d1)                 0.26       2.34 r
-  u_dut/U1090/ZN (inv0d0)                  0.08       2.41 f
-  u_dut/U1091/ZN (nr03d0)                  0.34       2.76 r
-  u_dut/U56/ZN (inv0d0)                    0.35       3.10 f
-  u_dut/U687/ZN (inv0d2)                   0.40       3.50 r
-  u_dut/U4754/ZN (aoi22d1)                 0.04       3.55 f
-  u_dut/U118/ZN (nd02d0)                   0.10       3.64 r
-  u_dut/U4755/ZN (nr02d0)                  0.08       3.72 f
-  u_dut/U122/ZN (nd02d0)                   0.08       3.81 r
-  u_dut/U4756/ZN (inv0d0)                  0.07       3.88 f
-  u_dut/U4761/ZN (oai21d1)                 0.15       4.03 r
-  u_dut/intadd_234/U58/CO (ad01d0)         0.15       4.18 r
-  u_dut/intadd_234/U57/S (ad01d0)          0.18       4.36 f
-  u_dut/U1304/ZN (inv0d0)                  0.12       4.48 r
-  u_dut/U130/ZN (nd02d0)                   0.10       4.58 f
-  u_dut/U4934/Z (aor21d1)                  0.14       4.72 f
-  u_dut/intadd_268/U7/CO (ad01d0)          0.20       4.92 f
-  u_dut/intadd_268/U6/CO (ad01d0)          0.19       5.11 f
-  u_dut/intadd_268/U5/CO (ad01d0)          0.19       5.30 f
-  u_dut/intadd_268/U4/CO (ad01d0)          0.19       5.49 f
-  u_dut/intadd_268/U3/CO (ad01d0)          0.19       5.68 f
-  u_dut/intadd_268/U2/CO (ad01d0)          0.21       5.89 f
-  u_dut/U1281/ZN (aoim21d1)                0.13       6.02 f
-  u_dut/U1292/CO (ad01d0)                  0.17       6.19 f
-  u_dut/U1282/ZN (inv0d0)                  0.16       6.34 r
-  u_dut/U4946/ZN (oai21d1)                 0.08       6.42 f
-  u_dut/intadd_277/U5/CO (ad01d0)          0.19       6.61 f
-  u_dut/intadd_277/U4/CO (ad01d0)          0.19       6.79 f
-  u_dut/intadd_277/U3/CO (ad01d0)          0.19       6.98 f
-  u_dut/intadd_277/U2/CO (ad01d0)          0.21       7.19 f
-  u_dut/U4947/Z (aor21d1)                  0.15       7.35 f
-  u_dut/intadd_251/U13/CO (ad01d0)         0.18       7.52 f
-  u_dut/intadd_251/U12/CO (ad01d0)         0.19       7.71 f
-  u_dut/intadd_251/U11/CO (ad01d0)         0.19       7.90 f
-  u_dut/intadd_251/U10/CO (ad01d0)         0.19       8.09 f
-  u_dut/intadd_251/U9/CO (ad01d0)          0.19       8.28 f
-  u_dut/intadd_251/U8/CO (ad01d0)          0.19       8.47 f
-  u_dut/intadd_251/U7/CO (ad01d0)          0.19       8.65 f
-  u_dut/intadd_251/U6/CO (ad01d0)          0.19       8.84 f
-  u_dut/intadd_251/U5/CO (ad01d0)          0.19       9.03 f
-  u_dut/intadd_251/U4/CO (ad01d0)          0.19       9.22 f
-  u_dut/intadd_251/U3/CO (ad01d0)          0.19       9.41 f
-  u_dut/intadd_251/U2/CO (ad01d0)          0.21       9.61 f
-  u_dut/U4951/ZN (inv0d0)                  0.11       9.72 r
-  u_dut/U4952/ZN (oai21d1)                 0.07       9.79 f
-  u_dut/intadd_269/U7/CO (ad01d0)          0.18       9.97 f
-  u_dut/intadd_269/U6/CO (ad01d0)          0.19      10.16 f
-  u_dut/intadd_269/U5/CO (ad01d0)          0.19      10.35 f
-  u_dut/intadd_269/U4/CO (ad01d0)          0.19      10.54 f
-  u_dut/intadd_269/U3/CO (ad01d0)          0.19      10.72 f
-  u_dut/intadd_269/U2/CO (ad01d0)          0.22      10.94 f
-  u_dut/U236/CO (cg01d0)                   0.17      11.11 f
-  u_dut/U1459/ZN (aoim21d1)                0.13      11.24 f
-  u_dut/U1464/CO (ad01d0)                  0.20      11.44 f
-  u_dut/U4953/Z (aor21d1)                  0.15      11.60 f
-  u_dut/intadd_272/U6/CO (ad01d0)          0.18      11.78 f
-  u_dut/intadd_272/U5/CO (ad01d0)          0.19      11.96 f
-  u_dut/intadd_272/U4/CO (ad01d0)          0.19      12.15 f
-  u_dut/intadd_272/U3/CO (ad01d0)          0.19      12.34 f
-  u_dut/intadd_272/U2/CO (ad01d0)          0.18      12.52 f
-  u_dut/U1177/ZN (inv0d0)                  0.16      12.67 r
-  u_dut/U4955/ZN (oai21d1)                 0.08      12.75 f
-  u_dut/intadd_253/U12/CO (ad01d0)         0.19      12.93 f
-  u_dut/intadd_253/U11/CO (ad01d0)         0.19      13.12 f
-  u_dut/intadd_253/U10/CO (ad01d0)         0.19      13.31 f
-  u_dut/intadd_253/U9/CO (ad01d0)          0.19      13.50 f
-  u_dut/intadd_253/U8/CO (ad01d0)          0.19      13.69 f
-  u_dut/intadd_253/U7/CO (ad01d0)          0.19      13.88 f
-  u_dut/intadd_253/U6/CO (ad01d0)          0.19      14.06 f
-  u_dut/intadd_253/U5/CO (ad01d0)          0.19      14.25 f
-  u_dut/intadd_253/U4/CO (ad01d0)          0.19      14.44 f
-  u_dut/intadd_253/U3/CO (ad01d0)          0.19      14.63 f
-  u_dut/intadd_253/U2/S (ad01d0)           0.23      14.86 r
-  u_dut/U396/ZN (nd02d0)                   0.13      14.99 f
-  u_dut/U1157/ZN (oai21d1)                 0.10      15.09 r
-  u_dut/U397/Z (or02d0)                    0.12      15.21 r
-  u_dut/U426/ZN (nd02d0)                   0.10      15.31 f
-  u_dut/U570/S (ad01d1)                    0.52      15.83 r
-  u_dut/U11/ZN (invbd2)                    0.58      16.41 f
-  u_dut/U5004/ZN (nd03d0)                  0.21      16.62 r
-  u_dut/U5005/ZN (aon211d1)                0.17      16.79 f
-  u_dut/U625/ZN (inv0d1)                   0.30      17.09 r
-  u_dut/U626/ZN (aoi22d1)                  0.07      17.15 f
-  u_dut/U5251/ZN (nd03d0)                  0.12      17.27 r
-  u_dut/U5252/ZN (aon211d1)                0.11      17.37 f
-  u_dut/intadd_257/U9/CO (ad01d0)          0.23      17.60 f
-  u_dut/intadd_257/U8/CO (ad01d0)          0.19      17.79 f
-  u_dut/intadd_257/U7/CO (ad01d0)          0.19      17.98 f
-  u_dut/intadd_257/U6/CO (ad01d0)          0.19      18.17 f
-  u_dut/intadd_257/U5/CO (ad01d0)          0.19      18.36 f
-  u_dut/intadd_257/U4/CO (ad01d0)          0.19      18.54 f
-  u_dut/intadd_257/U3/CO (ad01d0)          0.19      18.73 f
-  u_dut/intadd_257/U2/CO (ad01d0)          0.15      18.88 f
-  u_dut/U1749/ZN (inv0d0)                  0.39      19.26 r
-  u_dut/U1750/ZN (oaim22d1)                0.11      19.37 f
-  u_dut/U1770/CO (ad01d0)                  0.23      19.60 f
-  u_dut/U1756/ZN (aoi21d1)                 0.19      19.79 r
-  u_dut/U1768/ZN (nr02d0)                  0.10      19.89 f
-  u_dut/U5254/ZN (aoi21d1)                 0.12      20.01 r
-  u_dut/intadd_265/U7/S (ad01d0)           0.21      20.22 f
-  u_dut/U1789/ZN (inv0d0)                  0.16      20.38 r
-  u_dut/U1793/Z (mx02d1)                   0.16      20.55 r
-  u_dut/U1794/ZN (aoi22d1)                 0.07      20.61 f
-  u_dut/U1824/CO (ad01d0)                  0.24      20.85 f
-  u_dut/U1818/CO (ad01d0)                  0.22      21.07 f
-  u_dut/U1799/ZN (aoi21d1)                 0.15      21.22 r
-  u_dut/U1809/CO (ad01d0)                  0.15      21.37 r
-  u_dut/U420/CO (ad01d0)                   0.25      21.63 r
-  u_dut/U5622/ZN (aoi22d1)                 0.08      21.71 f
-  u_dut/U5674/CO (ad01d0)                  0.22      21.93 f
-  u_dut/U5710/CO (ad01d0)                  0.15      22.08 f
-  u_dut/U5711/Z (xr03d1)                   0.20      22.28 r
-  u_dut/U5712/Z (xr03d1)                   0.19      22.47 f
-  u_dut/U5713/Z (xr03d1)                   0.19      22.67 r
-  u_dut/U5714/Z (xr03d1)                   0.20      22.86 f
-  u_dut/U5718/Z (xr03d1)                   0.17      23.04 f
-  u_dut/U67/ZN (nd03d0)                    0.08      23.12 r
-  u_dut/U5719/ZN (aon211d1)                0.09      23.21 f
-  u_dut/U66/ZN (nd03d0)                    0.10      23.31 r
-  u_dut/U5720/ZN (aon211d1)                0.09      23.39 f
-  u_dut/U65/ZN (nd03d0)                    0.10      23.49 r
-  u_dut/U5721/ZN (aon211d1)                0.09      23.58 f
-  u_dut/U64/ZN (nd03d0)                    0.09      23.67 r
-  u_dut/U5722/ZN (aon211d1)                0.09      23.76 f
-  u_dut/U63/ZN (nd03d0)                    0.09      23.85 r
-  u_dut/U5723/ZN (aon211d1)                0.09      23.94 f
-  u_dut/U62/ZN (nd03d0)                    0.09      24.04 r
-  u_dut/U5724/ZN (aon211d1)                0.09      24.12 f
-  u_dut/U61/ZN (nd03d0)                    0.09      24.22 r
-  u_dut/U5725/ZN (aon211d1)                0.09      24.31 f
-  u_dut/U60/ZN (nd03d0)                    0.09      24.40 r
-  u_dut/U5726/ZN (aon211d1)                0.09      24.49 f
-  u_dut/U59/ZN (nd03d0)                    0.09      24.58 r
-  u_dut/U5727/ZN (aon211d1)                0.08      24.66 f
-  u_dut/U5739/Z (xr03d1)                   0.19      24.85 f
-  u_dut/U5791/ZN (aoi31d1)                 0.10      24.95 r
-  u_dut/U5792/ZN (aon211d1)                0.28      25.23 f
-  u_dut/U5793/ZN (inv0d1)                  0.42      25.65 r
-  u_dut/U1/ZN (inv0d1)                     0.37      26.02 f
-  u_dut/U5813/ZN (oai211d1)                0.15      26.17 r
-  u_dut/U470/ZN (nd02d0)                   0.08      26.25 f
-  u_dut/U5814/ZN (oai21d1)                 0.06      26.31 r
-  u_dut/r[7] (Barrett_reminder)            0.00      26.31 r
-  r_reg[7]/D (dfcrq1)                      0.00      26.31 r
-  data arrival time                                  26.31
+  mu_reg_reg[23]/CP (dfcrq1)               0.00       0.00 r
+  mu_reg_reg[23]/Q (dfcrq1)                0.60       0.60 f
+  U4511/ZN (inv0d2)                        0.20       0.80 r
+  U3612/ZN (invbd2)                        0.37       1.17 f
+  U407/ZN (xn02d1)                         0.74       1.91 r
+  U4513/ZN (nr02d1)                        0.19       2.10 f
+  U4514/ZN (invbd2)                        0.22       2.32 r
+  U4282/ZN (invbd2)                        0.39       2.71 f
+  U5450/ZN (nd02d1)                        0.24       2.95 r
+  U4123/ZN (nd03d1)                        0.22       3.17 f
+  U5453/Z (ora21d1)                        0.38       3.55 f
+  U5454/ZN (inv0d0)                        0.31       3.86 r
+  U5455/ZN (nd03d1)                        0.24       4.10 f
+  U5456/ZN (nd02d0)                        0.21       4.31 r
+  U5457/ZN (nd02d0)                        0.24       4.55 f
+  U5458/CO (cg01d1)                        0.38       4.93 f
+  U5459/CO (cg01d1)                        0.34       5.27 f
+  U5460/ZN (inv0d0)                        0.29       5.56 r
+  U5461/CO (cg01d1)                        0.36       5.92 r
+  U5462/CO (cg01d1)                        0.32       6.24 r
+  U5463/CO (cg01d1)                        0.32       6.56 r
+  U5464/CO (cg01d1)                        0.32       6.88 r
+  U5465/CO (cg01d1)                        0.32       7.20 r
+  U5466/CO (cg01d1)                        0.32       7.52 r
+  U5467/CO (cg01d1)                        0.32       7.84 r
+  U5468/CO (cg01d1)                        0.32       8.16 r
+  U5469/CO (cg01d1)                        0.32       8.48 r
+  U5470/CO (cg01d1)                        0.32       8.80 r
+  U2594/CO (cg01d0)                        0.44       9.24 r
+  U5471/CO (cg01d1)                        0.37       9.61 r
+  U5472/CO (cg01d1)                        0.32       9.93 r
+  U2659/CO (cg01d0)                        0.44      10.37 r
+  U5473/CO (cg01d1)                        0.37      10.74 r
+  U5474/CO (cg01d1)                        0.32      11.06 r
+  U2660/CO (cg01d0)                        0.44      11.50 r
+  U5475/CO (cg01d1)                        0.37      11.86 r
+  U5476/CO (cg01d1)                        0.32      12.18 r
+  U2748/CO (cg01d0)                        0.44      12.62 r
+  U5477/CO (cg01d1)                        0.37      12.99 r
+  U5478/CO (cg01d1)                        0.32      13.31 r
+  U1709/Z (xr03d1)                         0.37      13.68 f
+  U5562/ZN (inv0d0)                        0.36      14.04 r
+  U5756/CO (cg01d1)                        0.38      14.41 r
+  U1671/Z (xr03d1)                         0.37      14.78 f
+  U5845/ZN (inv0d0)                        0.35      15.13 r
+  U6140/CO (cg01d1)                        0.35      15.48 r
+  U1633/Z (xr03d1)                         0.36      15.84 f
+  U6216/ZN (inv0d0)                        0.35      16.19 r
+  U6541/CO (cg01d1)                        0.35      16.54 r
+  U1596/Z (xr03d1)                         0.39      16.93 f
+  U168/ZN (inv0d0)                         0.30      17.23 r
+  U6978/ZN (oaim21d1)                      0.26      17.49 r
+  U2976/ZN (nd02d1)                        0.17      17.66 f
+  U646/ZN (nd12d0)                         0.25      17.91 r
+  U1557/ZN (nd02d1)                        0.20      18.11 f
+  U6979/CO (cg01d1)                        0.35      18.47 f
+  U6980/CO (cg01d1)                        0.34      18.81 f
+  U6981/CO (cg01d1)                        0.34      19.16 f
+  U1527/Z (xr03d1)                         0.33      19.48 f
+  U7064/ZN (inv0d1)                        0.17      19.65 r
+  U7071/ZN (nr02d1)                        0.11      19.76 f
+  U1506/ZN (nd12d1)                        0.20      19.96 f
+  U817/ZN (nd02d1)                         0.19      20.14 r
+  U1489/Z (xr03d1)                         0.38      20.53 f
+  U7546/ZN (inv0d1)                        0.17      20.69 r
+  U809/ZN (nd12d1)                         0.20      20.89 r
+  U804/ZN (nd02d1)                         0.13      21.02 f
+  U7961/ZN (nd02d2)                        0.14      21.15 r
+  U803/ZN (nd12d1)                         0.12      21.27 f
+  U7962/ZN (nd02d2)                        0.12      21.39 r
+  U8550/CO (cg01d1)                        0.31      21.71 r
+  U9018/ZN (inv0d1)                        0.08      21.79 f
+  U2305/CO (cg01d1)                        0.33      22.11 f
+  U9114/ZN (inv0d1)                        0.12      22.24 r
+  U9115/CO (cg01d1)                        0.30      22.54 r
+  U9282/ZN (inv0d1)                        0.10      22.64 f
+  U9283/ZN (nd02d2)                        0.10      22.74 r
+  U1308/ZN (nd02d1)                        0.14      22.88 f
+  U9286/ZN (inv0d0)                        0.32      23.20 r
+  U9287/ZN (nr02d1)                        0.17      23.37 f
+  U10258/ZN (inv0d1)                       0.18      23.55 r
+  U1283/ZN (nd02d1)                        0.13      23.68 f
+  U10259/ZN (nr02d1)                       0.20      23.88 r
+  U10260/ZN (nd12d1)                       0.15      24.03 f
+  U1270/ZN (nd02d1)                        0.21      24.24 r
+  U1266/ZN (mi02d4)                        0.69      24.93 r
+  U10470/ZN (invbd2)                       0.33      25.26 f
+  U10471/ZN (nd12d1)                       0.42      25.69 f
+  U10546/ZN (nd12d1)                       0.26      25.95 f
+  U1246/ZN (nd12d1)                        0.22      26.17 r
+  U1242/Z (buffd7)                         0.29      26.46 r
+  U11532/ZN (nd02d0)                       0.16      26.62 f
+  U3497/ZN (nd03d0)                        0.32      26.94 r
+  U11533/ZN (nd03d1)                       0.26      27.20 f
+  U3500/CO (cg01d0)                        0.43      27.62 f
+  U3502/CO (cg01d0)                        0.37      28.00 f
+  U3506/CO (cg01d0)                        0.37      28.37 f
+  U3510/CO (cg01d0)                        0.37      28.74 f
+  U3516/CO (cg01d0)                        0.37      29.11 f
+  U3517/CO (cg01d0)                        0.37      29.48 f
+  U11560/CO (cg01d1)                       0.36      29.83 f
+  U11561/CO (cg01d1)                       0.34      30.18 f
+  U3521/CO (cg01d0)                        0.36      30.54 f
+  U11562/CO (cg01d1)                       0.36      30.89 f
+  U11563/CO (cg01d1)                       0.34      31.24 f
+  U1994/CO (cg01d1)                        0.36      31.60 f
+  u_dut/intadd_388/U5/CO (ad01d1)          0.58      32.18 f
+  u_dut/intadd_388/U4/CO (ad01d0)          0.46      32.64 f
+  u_dut/intadd_388/U3/CO (ad01d1)          0.44      33.08 f
+  u_dut/intadd_388/U2/CO (ad01d1)          0.47      33.55 f
+  U11221/CO (cg01d1)                       0.41      33.96 f
+  U1025/ZN (aoi21d1)                       0.50      34.47 r
+  U3530/ZN (oai21d1)                       0.23      34.70 f
+  U8/Z (aor21d1)                           0.47      35.17 f
+  U11447/ZN (inv0d0)                       0.35      35.52 r
+  U11448/ZN (aoi22d1)                      0.15      35.67 f
+  U11449/Z (xr03d2)                        0.32      35.99 f
+  U11812/ZN (inv0d0)                       0.36      36.34 r
+  U11813/Z (xr03d2)                        0.55      36.89 r
+  U11814/ZN (inv0d1)                       0.13      37.02 f
+  U11815/ZN (nd02d2)                       0.11      37.13 r
+  U11897/ZN (nd02d2)                       0.08      37.21 f
+  U11900/ZN (aoi22d1)                      0.33      37.54 r
+  U971/ZN (nd02d1)                         0.18      37.71 f
+  U11902/ZN (aoi22d1)                      0.28      37.99 r
+  U11904/ZN (nr02d2)                       0.09      38.08 f
+  U1985/ZN (nr02d2)                        0.21      38.29 r
+  U11905/Z (buffd7)                        0.26      38.55 r
+  U2384/ZN (inv0d7)                        0.14      38.69 f
+  U12009/ZN (oai211d1)                     0.16      38.85 r
+  U12010/Z (xr02d1)                        0.48      39.33 f
+  r_reg[7]/D (dfcrq1)                      0.00      39.33 f
+  data arrival time                                  39.33
 
   clock clk (rise edge)                   40.00      40.00
   clock network delay (ideal)              0.00      40.00
   clock uncertainty                       -0.50      39.50
   r_reg[7]/CP (dfcrq1)                     0.00      39.50 r
-  library setup time                      -0.05      39.45
-  data required time                                 39.45
+  library setup time                      -0.16      39.34
+  data required time                                 39.34
   -----------------------------------------------------------
-  data required time                                 39.45
-  data arrival time                                 -26.31
+  data required time                                 39.34
+  data arrival time                                 -39.33
   -----------------------------------------------------------
-  slack (MET)                                        13.14
-
-
-  Startpoint: mu_reg_reg[5]
-              (rising edge-triggered flip-flop clocked by clk)
-  Endpoint: r_reg[10] (rising edge-triggered flip-flop clocked by clk)
-  Path Group: clk
-  Path Type: max
-
-  Des/Clust/Port     Wire Load Model       Library
-  ------------------------------------------------
-  barrett_synth_wrap 280000                tsl18fs120_scl_ff
-
-  Point                                    Incr       Path
-  -----------------------------------------------------------
-  clock clk (rise edge)                    0.00       0.00
-  clock network delay (ideal)              0.00       0.00
-  mu_reg_reg[5]/CP (dfcrq1)                0.00       0.00 r
-  mu_reg_reg[5]/Q (dfcrq1)                 0.41       0.41 r
-  u_dut/mu[5] (Barrett_reminder)           0.00       0.41 r
-  u_dut/U1067/Z (buffd1)                   0.47       0.88 r
-  u_dut/U54/ZN (inv0d7)                    0.42       1.30 f
-  u_dut/U96/Z (buffd3)                     0.43       1.72 f
-  u_dut/U1069/Z (buffd1)                   0.35       2.08 f
-  u_dut/U1070/ZN (aoi22d1)                 0.26       2.34 r
-  u_dut/U1090/ZN (inv0d0)                  0.08       2.41 f
-  u_dut/U1091/ZN (nr03d0)                  0.34       2.76 r
-  u_dut/U56/ZN (inv0d0)                    0.35       3.10 f
-  u_dut/U687/ZN (inv0d2)                   0.40       3.50 r
-  u_dut/U4754/ZN (aoi22d1)                 0.04       3.55 f
-  u_dut/U118/ZN (nd02d0)                   0.10       3.64 r
-  u_dut/U4755/ZN (nr02d0)                  0.08       3.72 f
-  u_dut/U122/ZN (nd02d0)                   0.08       3.81 r
-  u_dut/U4756/ZN (inv0d0)                  0.07       3.88 f
-  u_dut/U4761/ZN (oai21d1)                 0.15       4.03 r
-  u_dut/intadd_234/U58/CO (ad01d0)         0.15       4.18 r
-  u_dut/intadd_234/U57/S (ad01d0)          0.18       4.36 f
-  u_dut/U1304/ZN (inv0d0)                  0.12       4.48 r
-  u_dut/U130/ZN (nd02d0)                   0.10       4.58 f
-  u_dut/U4934/Z (aor21d1)                  0.14       4.72 f
-  u_dut/intadd_268/U7/CO (ad01d0)          0.20       4.92 f
-  u_dut/intadd_268/U6/CO (ad01d0)          0.19       5.11 f
-  u_dut/intadd_268/U5/CO (ad01d0)          0.19       5.30 f
-  u_dut/intadd_268/U4/CO (ad01d0)          0.19       5.49 f
-  u_dut/intadd_268/U3/CO (ad01d0)          0.19       5.68 f
-  u_dut/intadd_268/U2/CO (ad01d0)          0.21       5.89 f
-  u_dut/U1281/ZN (aoim21d1)                0.13       6.02 f
-  u_dut/U1292/CO (ad01d0)                  0.17       6.19 f
-  u_dut/U1282/ZN (inv0d0)                  0.16       6.34 r
-  u_dut/U4946/ZN (oai21d1)                 0.08       6.42 f
-  u_dut/intadd_277/U5/CO (ad01d0)          0.19       6.61 f
-  u_dut/intadd_277/U4/CO (ad01d0)          0.19       6.79 f
-  u_dut/intadd_277/U3/CO (ad01d0)          0.19       6.98 f
-  u_dut/intadd_277/U2/CO (ad01d0)          0.21       7.19 f
-  u_dut/U4947/Z (aor21d1)                  0.15       7.35 f
-  u_dut/intadd_251/U13/CO (ad01d0)         0.18       7.52 f
-  u_dut/intadd_251/U12/CO (ad01d0)         0.19       7.71 f
-  u_dut/intadd_251/U11/CO (ad01d0)         0.19       7.90 f
-  u_dut/intadd_251/U10/CO (ad01d0)         0.19       8.09 f
-  u_dut/intadd_251/U9/CO (ad01d0)          0.19       8.28 f
-  u_dut/intadd_251/U8/CO (ad01d0)          0.19       8.47 f
-  u_dut/intadd_251/U7/CO (ad01d0)          0.19       8.65 f
-  u_dut/intadd_251/U6/CO (ad01d0)          0.19       8.84 f
-  u_dut/intadd_251/U5/CO (ad01d0)          0.19       9.03 f
-  u_dut/intadd_251/U4/CO (ad01d0)          0.19       9.22 f
-  u_dut/intadd_251/U3/CO (ad01d0)          0.19       9.41 f
-  u_dut/intadd_251/U2/CO (ad01d0)          0.21       9.61 f
-  u_dut/U4951/ZN (inv0d0)                  0.11       9.72 r
-  u_dut/U4952/ZN (oai21d1)                 0.07       9.79 f
-  u_dut/intadd_269/U7/CO (ad01d0)          0.18       9.97 f
-  u_dut/intadd_269/U6/CO (ad01d0)          0.19      10.16 f
-  u_dut/intadd_269/U5/CO (ad01d0)          0.19      10.35 f
-  u_dut/intadd_269/U4/CO (ad01d0)          0.19      10.54 f
-  u_dut/intadd_269/U3/CO (ad01d0)          0.19      10.72 f
-  u_dut/intadd_269/U2/CO (ad01d0)          0.22      10.94 f
-  u_dut/U236/CO (cg01d0)                   0.17      11.11 f
-  u_dut/U1459/ZN (aoim21d1)                0.13      11.24 f
-  u_dut/U1464/CO (ad01d0)                  0.20      11.44 f
-  u_dut/U4953/Z (aor21d1)                  0.15      11.60 f
-  u_dut/intadd_272/U6/CO (ad01d0)          0.18      11.78 f
-  u_dut/intadd_272/U5/CO (ad01d0)          0.19      11.96 f
-  u_dut/intadd_272/U4/CO (ad01d0)          0.19      12.15 f
-  u_dut/intadd_272/U3/CO (ad01d0)          0.19      12.34 f
-  u_dut/intadd_272/U2/CO (ad01d0)          0.18      12.52 f
-  u_dut/U1177/ZN (inv0d0)                  0.16      12.67 r
-  u_dut/U4955/ZN (oai21d1)                 0.08      12.75 f
-  u_dut/intadd_253/U12/CO (ad01d0)         0.19      12.93 f
-  u_dut/intadd_253/U11/CO (ad01d0)         0.19      13.12 f
-  u_dut/intadd_253/U10/CO (ad01d0)         0.19      13.31 f
-  u_dut/intadd_253/U9/CO (ad01d0)          0.19      13.50 f
-  u_dut/intadd_253/U8/CO (ad01d0)          0.19      13.69 f
-  u_dut/intadd_253/U7/CO (ad01d0)          0.19      13.88 f
-  u_dut/intadd_253/U6/CO (ad01d0)          0.19      14.06 f
-  u_dut/intadd_253/U5/CO (ad01d0)          0.19      14.25 f
-  u_dut/intadd_253/U4/CO (ad01d0)          0.19      14.44 f
-  u_dut/intadd_253/U3/CO (ad01d0)          0.19      14.63 f
-  u_dut/intadd_253/U2/S (ad01d0)           0.23      14.86 r
-  u_dut/U396/ZN (nd02d0)                   0.13      14.99 f
-  u_dut/U1157/ZN (oai21d1)                 0.10      15.09 r
-  u_dut/U397/Z (or02d0)                    0.12      15.21 r
-  u_dut/U426/ZN (nd02d0)                   0.10      15.31 f
-  u_dut/U570/S (ad01d1)                    0.52      15.83 r
-  u_dut/U11/ZN (invbd2)                    0.58      16.41 f
-  u_dut/U5004/ZN (nd03d0)                  0.21      16.62 r
-  u_dut/U5005/ZN (aon211d1)                0.17      16.79 f
-  u_dut/U625/ZN (inv0d1)                   0.30      17.09 r
-  u_dut/U626/ZN (aoi22d1)                  0.07      17.15 f
-  u_dut/U5251/ZN (nd03d0)                  0.12      17.27 r
-  u_dut/U5252/ZN (aon211d1)                0.11      17.37 f
-  u_dut/intadd_257/U9/CO (ad01d0)          0.23      17.60 f
-  u_dut/intadd_257/U8/CO (ad01d0)          0.19      17.79 f
-  u_dut/intadd_257/U7/CO (ad01d0)          0.19      17.98 f
-  u_dut/intadd_257/U6/CO (ad01d0)          0.19      18.17 f
-  u_dut/intadd_257/U5/CO (ad01d0)          0.19      18.36 f
-  u_dut/intadd_257/U4/CO (ad01d0)          0.19      18.54 f
-  u_dut/intadd_257/U3/CO (ad01d0)          0.19      18.73 f
-  u_dut/intadd_257/U2/CO (ad01d0)          0.15      18.88 f
-  u_dut/U1749/ZN (inv0d0)                  0.39      19.26 r
-  u_dut/U1750/ZN (oaim22d1)                0.11      19.37 f
-  u_dut/U1770/CO (ad01d0)                  0.23      19.60 f
-  u_dut/U1756/ZN (aoi21d1)                 0.19      19.79 r
-  u_dut/U1768/ZN (nr02d0)                  0.10      19.89 f
-  u_dut/U5254/ZN (aoi21d1)                 0.12      20.01 r
-  u_dut/intadd_265/U7/S (ad01d0)           0.21      20.22 f
-  u_dut/U1789/ZN (inv0d0)                  0.16      20.38 r
-  u_dut/U1793/Z (mx02d1)                   0.16      20.55 r
-  u_dut/U1794/ZN (aoi22d1)                 0.07      20.61 f
-  u_dut/U1824/CO (ad01d0)                  0.24      20.85 f
-  u_dut/U1818/CO (ad01d0)                  0.22      21.07 f
-  u_dut/U1799/ZN (aoi21d1)                 0.15      21.22 r
-  u_dut/U1809/CO (ad01d0)                  0.15      21.37 r
-  u_dut/U420/CO (ad01d0)                   0.25      21.63 r
-  u_dut/U5622/ZN (aoi22d1)                 0.08      21.71 f
-  u_dut/U5674/CO (ad01d0)                  0.22      21.93 f
-  u_dut/U5710/CO (ad01d0)                  0.15      22.08 f
-  u_dut/U5711/Z (xr03d1)                   0.20      22.28 r
-  u_dut/U5712/Z (xr03d1)                   0.19      22.47 f
-  u_dut/U5713/Z (xr03d1)                   0.19      22.67 r
-  u_dut/U5714/Z (xr03d1)                   0.20      22.86 f
-  u_dut/U5718/Z (xr03d1)                   0.17      23.04 f
-  u_dut/U67/ZN (nd03d0)                    0.08      23.12 r
-  u_dut/U5719/ZN (aon211d1)                0.09      23.21 f
-  u_dut/U66/ZN (nd03d0)                    0.10      23.31 r
-  u_dut/U5720/ZN (aon211d1)                0.09      23.39 f
-  u_dut/U65/ZN (nd03d0)                    0.10      23.49 r
-  u_dut/U5721/ZN (aon211d1)                0.09      23.58 f
-  u_dut/U64/ZN (nd03d0)                    0.09      23.67 r
-  u_dut/U5722/ZN (aon211d1)                0.09      23.76 f
-  u_dut/U63/ZN (nd03d0)                    0.09      23.85 r
-  u_dut/U5723/ZN (aon211d1)                0.09      23.94 f
-  u_dut/U62/ZN (nd03d0)                    0.09      24.04 r
-  u_dut/U5724/ZN (aon211d1)                0.09      24.12 f
-  u_dut/U61/ZN (nd03d0)                    0.09      24.22 r
-  u_dut/U5725/ZN (aon211d1)                0.09      24.31 f
-  u_dut/U60/ZN (nd03d0)                    0.09      24.40 r
-  u_dut/U5726/ZN (aon211d1)                0.09      24.49 f
-  u_dut/U59/ZN (nd03d0)                    0.09      24.58 r
-  u_dut/U5727/ZN (aon211d1)                0.08      24.66 f
-  u_dut/U5739/Z (xr03d1)                   0.19      24.85 f
-  u_dut/U5791/ZN (aoi31d1)                 0.10      24.95 r
-  u_dut/U5792/ZN (aon211d1)                0.28      25.23 f
-  u_dut/U5793/ZN (inv0d1)                  0.42      25.65 r
-  u_dut/U1/ZN (inv0d1)                     0.37      26.02 f
-  u_dut/U5819/ZN (oai211d1)                0.15      26.17 r
-  u_dut/U474/ZN (nd02d0)                   0.08      26.25 f
-  u_dut/U5820/ZN (oai21d1)                 0.05      26.31 r
-  u_dut/r[10] (Barrett_reminder)           0.00      26.31 r
-  r_reg[10]/D (dfcrq1)                     0.00      26.31 r
-  data arrival time                                  26.31
-
-  clock clk (rise edge)                   40.00      40.00
-  clock network delay (ideal)              0.00      40.00
-  clock uncertainty                       -0.50      39.50
-  r_reg[10]/CP (dfcrq1)                    0.00      39.50 r
-  library setup time                      -0.05      39.45
-  data required time                                 39.45
-  -----------------------------------------------------------
-  data required time                                 39.45
-  data arrival time                                 -26.31
-  -----------------------------------------------------------
-  slack (MET)                                        13.14
-
-
-  Startpoint: mu_reg_reg[5]
-              (rising edge-triggered flip-flop clocked by clk)
-  Endpoint: r_reg[4] (rising edge-triggered flip-flop clocked by clk)
-  Path Group: clk
-  Path Type: max
-
-  Des/Clust/Port     Wire Load Model       Library
-  ------------------------------------------------
-  barrett_synth_wrap 280000                tsl18fs120_scl_ff
-
-  Point                                    Incr       Path
-  -----------------------------------------------------------
-  clock clk (rise edge)                    0.00       0.00
-  clock network delay (ideal)              0.00       0.00
-  mu_reg_reg[5]/CP (dfcrq1)                0.00       0.00 r
-  mu_reg_reg[5]/Q (dfcrq1)                 0.41       0.41 r
-  u_dut/mu[5] (Barrett_reminder)           0.00       0.41 r
-  u_dut/U1067/Z (buffd1)                   0.47       0.88 r
-  u_dut/U54/ZN (inv0d7)                    0.42       1.30 f
-  u_dut/U96/Z (buffd3)                     0.43       1.72 f
-  u_dut/U1069/Z (buffd1)                   0.35       2.08 f
-  u_dut/U1070/ZN (aoi22d1)                 0.26       2.34 r
-  u_dut/U1090/ZN (inv0d0)                  0.08       2.41 f
-  u_dut/U1091/ZN (nr03d0)                  0.34       2.76 r
-  u_dut/U56/ZN (inv0d0)                    0.35       3.10 f
-  u_dut/U687/ZN (inv0d2)                   0.40       3.50 r
-  u_dut/U4754/ZN (aoi22d1)                 0.04       3.55 f
-  u_dut/U118/ZN (nd02d0)                   0.10       3.64 r
-  u_dut/U4755/ZN (nr02d0)                  0.08       3.72 f
-  u_dut/U122/ZN (nd02d0)                   0.08       3.81 r
-  u_dut/U4756/ZN (inv0d0)                  0.07       3.88 f
-  u_dut/U4761/ZN (oai21d1)                 0.15       4.03 r
-  u_dut/intadd_234/U58/CO (ad01d0)         0.15       4.18 r
-  u_dut/intadd_234/U57/S (ad01d0)          0.18       4.36 f
-  u_dut/U1304/ZN (inv0d0)                  0.12       4.48 r
-  u_dut/U130/ZN (nd02d0)                   0.10       4.58 f
-  u_dut/U4934/Z (aor21d1)                  0.14       4.72 f
-  u_dut/intadd_268/U7/CO (ad01d0)          0.20       4.92 f
-  u_dut/intadd_268/U6/CO (ad01d0)          0.19       5.11 f
-  u_dut/intadd_268/U5/CO (ad01d0)          0.19       5.30 f
-  u_dut/intadd_268/U4/CO (ad01d0)          0.19       5.49 f
-  u_dut/intadd_268/U3/CO (ad01d0)          0.19       5.68 f
-  u_dut/intadd_268/U2/CO (ad01d0)          0.21       5.89 f
-  u_dut/U1281/ZN (aoim21d1)                0.13       6.02 f
-  u_dut/U1292/CO (ad01d0)                  0.17       6.19 f
-  u_dut/U1282/ZN (inv0d0)                  0.16       6.34 r
-  u_dut/U4946/ZN (oai21d1)                 0.08       6.42 f
-  u_dut/intadd_277/U5/CO (ad01d0)          0.19       6.61 f
-  u_dut/intadd_277/U4/CO (ad01d0)          0.19       6.79 f
-  u_dut/intadd_277/U3/CO (ad01d0)          0.19       6.98 f
-  u_dut/intadd_277/U2/CO (ad01d0)          0.21       7.19 f
-  u_dut/U4947/Z (aor21d1)                  0.15       7.35 f
-  u_dut/intadd_251/U13/CO (ad01d0)         0.18       7.52 f
-  u_dut/intadd_251/U12/CO (ad01d0)         0.19       7.71 f
-  u_dut/intadd_251/U11/CO (ad01d0)         0.19       7.90 f
-  u_dut/intadd_251/U10/CO (ad01d0)         0.19       8.09 f
-  u_dut/intadd_251/U9/CO (ad01d0)          0.19       8.28 f
-  u_dut/intadd_251/U8/CO (ad01d0)          0.19       8.47 f
-  u_dut/intadd_251/U7/CO (ad01d0)          0.19       8.65 f
-  u_dut/intadd_251/U6/CO (ad01d0)          0.19       8.84 f
-  u_dut/intadd_251/U5/CO (ad01d0)          0.19       9.03 f
-  u_dut/intadd_251/U4/CO (ad01d0)          0.19       9.22 f
-  u_dut/intadd_251/U3/CO (ad01d0)          0.19       9.41 f
-  u_dut/intadd_251/U2/CO (ad01d0)          0.21       9.61 f
-  u_dut/U4951/ZN (inv0d0)                  0.11       9.72 r
-  u_dut/U4952/ZN (oai21d1)                 0.07       9.79 f
-  u_dut/intadd_269/U7/CO (ad01d0)          0.18       9.97 f
-  u_dut/intadd_269/U6/CO (ad01d0)          0.19      10.16 f
-  u_dut/intadd_269/U5/CO (ad01d0)          0.19      10.35 f
-  u_dut/intadd_269/U4/CO (ad01d0)          0.19      10.54 f
-  u_dut/intadd_269/U3/CO (ad01d0)          0.19      10.72 f
-  u_dut/intadd_269/U2/CO (ad01d0)          0.22      10.94 f
-  u_dut/U236/CO (cg01d0)                   0.17      11.11 f
-  u_dut/U1459/ZN (aoim21d1)                0.13      11.24 f
-  u_dut/U1464/CO (ad01d0)                  0.20      11.44 f
-  u_dut/U4953/Z (aor21d1)                  0.15      11.60 f
-  u_dut/intadd_272/U6/CO (ad01d0)          0.18      11.78 f
-  u_dut/intadd_272/U5/CO (ad01d0)          0.19      11.96 f
-  u_dut/intadd_272/U4/CO (ad01d0)          0.19      12.15 f
-  u_dut/intadd_272/U3/CO (ad01d0)          0.19      12.34 f
-  u_dut/intadd_272/U2/CO (ad01d0)          0.18      12.52 f
-  u_dut/U1177/ZN (inv0d0)                  0.16      12.67 r
-  u_dut/U4955/ZN (oai21d1)                 0.08      12.75 f
-  u_dut/intadd_253/U12/CO (ad01d0)         0.19      12.93 f
-  u_dut/intadd_253/U11/CO (ad01d0)         0.19      13.12 f
-  u_dut/intadd_253/U10/CO (ad01d0)         0.19      13.31 f
-  u_dut/intadd_253/U9/CO (ad01d0)          0.19      13.50 f
-  u_dut/intadd_253/U8/CO (ad01d0)          0.19      13.69 f
-  u_dut/intadd_253/U7/CO (ad01d0)          0.19      13.88 f
-  u_dut/intadd_253/U6/CO (ad01d0)          0.19      14.06 f
-  u_dut/intadd_253/U5/CO (ad01d0)          0.19      14.25 f
-  u_dut/intadd_253/U4/CO (ad01d0)          0.19      14.44 f
-  u_dut/intadd_253/U3/CO (ad01d0)          0.19      14.63 f
-  u_dut/intadd_253/U2/S (ad01d0)           0.23      14.86 r
-  u_dut/U396/ZN (nd02d0)                   0.13      14.99 f
-  u_dut/U1157/ZN (oai21d1)                 0.10      15.09 r
-  u_dut/U397/Z (or02d0)                    0.12      15.21 r
-  u_dut/U426/ZN (nd02d0)                   0.10      15.31 f
-  u_dut/U570/S (ad01d1)                    0.52      15.83 r
-  u_dut/U11/ZN (invbd2)                    0.58      16.41 f
-  u_dut/U5004/ZN (nd03d0)                  0.21      16.62 r
-  u_dut/U5005/ZN (aon211d1)                0.17      16.79 f
-  u_dut/U625/ZN (inv0d1)                   0.30      17.09 r
-  u_dut/U626/ZN (aoi22d1)                  0.07      17.15 f
-  u_dut/U5251/ZN (nd03d0)                  0.12      17.27 r
-  u_dut/U5252/ZN (aon211d1)                0.11      17.37 f
-  u_dut/intadd_257/U9/CO (ad01d0)          0.23      17.60 f
-  u_dut/intadd_257/U8/CO (ad01d0)          0.19      17.79 f
-  u_dut/intadd_257/U7/CO (ad01d0)          0.19      17.98 f
-  u_dut/intadd_257/U6/CO (ad01d0)          0.19      18.17 f
-  u_dut/intadd_257/U5/CO (ad01d0)          0.19      18.36 f
-  u_dut/intadd_257/U4/CO (ad01d0)          0.19      18.54 f
-  u_dut/intadd_257/U3/CO (ad01d0)          0.19      18.73 f
-  u_dut/intadd_257/U2/CO (ad01d0)          0.15      18.88 f
-  u_dut/U1749/ZN (inv0d0)                  0.39      19.26 r
-  u_dut/U1750/ZN (oaim22d1)                0.11      19.37 f
-  u_dut/U1770/CO (ad01d0)                  0.23      19.60 f
-  u_dut/U1756/ZN (aoi21d1)                 0.19      19.79 r
-  u_dut/U1768/ZN (nr02d0)                  0.10      19.89 f
-  u_dut/U5254/ZN (aoi21d1)                 0.12      20.01 r
-  u_dut/intadd_265/U7/S (ad01d0)           0.21      20.22 f
-  u_dut/U1789/ZN (inv0d0)                  0.16      20.38 r
-  u_dut/U1793/Z (mx02d1)                   0.16      20.55 r
-  u_dut/U1794/ZN (aoi22d1)                 0.07      20.61 f
-  u_dut/U1824/CO (ad01d0)                  0.24      20.85 f
-  u_dut/U1818/CO (ad01d0)                  0.22      21.07 f
-  u_dut/U1799/ZN (aoi21d1)                 0.15      21.22 r
-  u_dut/U1809/CO (ad01d0)                  0.15      21.37 r
-  u_dut/U420/CO (ad01d0)                   0.25      21.63 r
-  u_dut/U5622/ZN (aoi22d1)                 0.08      21.71 f
-  u_dut/U5674/CO (ad01d0)                  0.22      21.93 f
-  u_dut/U5710/CO (ad01d0)                  0.15      22.08 f
-  u_dut/U5711/Z (xr03d1)                   0.20      22.28 r
-  u_dut/U5712/Z (xr03d1)                   0.19      22.47 f
-  u_dut/U5713/Z (xr03d1)                   0.19      22.67 r
-  u_dut/U5714/Z (xr03d1)                   0.20      22.86 f
-  u_dut/U5718/Z (xr03d1)                   0.17      23.04 f
-  u_dut/U67/ZN (nd03d0)                    0.08      23.12 r
-  u_dut/U5719/ZN (aon211d1)                0.09      23.21 f
-  u_dut/U66/ZN (nd03d0)                    0.10      23.31 r
-  u_dut/U5720/ZN (aon211d1)                0.09      23.39 f
-  u_dut/U65/ZN (nd03d0)                    0.10      23.49 r
-  u_dut/U5721/ZN (aon211d1)                0.09      23.58 f
-  u_dut/U64/ZN (nd03d0)                    0.09      23.67 r
-  u_dut/U5722/ZN (aon211d1)                0.09      23.76 f
-  u_dut/U63/ZN (nd03d0)                    0.09      23.85 r
-  u_dut/U5723/ZN (aon211d1)                0.09      23.94 f
-  u_dut/U62/ZN (nd03d0)                    0.09      24.04 r
-  u_dut/U5724/ZN (aon211d1)                0.09      24.12 f
-  u_dut/U61/ZN (nd03d0)                    0.09      24.22 r
-  u_dut/U5725/ZN (aon211d1)                0.09      24.31 f
-  u_dut/U60/ZN (nd03d0)                    0.09      24.40 r
-  u_dut/U5726/ZN (aon211d1)                0.09      24.49 f
-  u_dut/U59/ZN (nd03d0)                    0.09      24.58 r
-  u_dut/U5727/ZN (aon211d1)                0.08      24.66 f
-  u_dut/U5739/Z (xr03d1)                   0.19      24.85 f
-  u_dut/U5791/ZN (aoi31d1)                 0.10      24.95 r
-  u_dut/U5792/ZN (aon211d1)                0.28      25.23 f
-  u_dut/U5793/ZN (inv0d1)                  0.42      25.65 r
-  u_dut/U1/ZN (inv0d1)                     0.37      26.02 f
-  u_dut/U5803/ZN (oai211d1)                0.15      26.17 r
-  u_dut/U468/ZN (nd02d0)                   0.08      26.25 f
-  u_dut/U5804/ZN (oai21d1)                 0.05      26.31 r
-  u_dut/r[4] (Barrett_reminder)            0.00      26.31 r
-  r_reg[4]/D (dfcrq1)                      0.00      26.31 r
-  data arrival time                                  26.31
-
-  clock clk (rise edge)                   40.00      40.00
-  clock network delay (ideal)              0.00      40.00
-  clock uncertainty                       -0.50      39.50
-  r_reg[4]/CP (dfcrq1)                     0.00      39.50 r
-  library setup time                      -0.05      39.45
-  data required time                                 39.45
-  -----------------------------------------------------------
-  data required time                                 39.45
-  data arrival time                                 -26.31
-  -----------------------------------------------------------
-  slack (MET)                                        13.14
-
-
-  Startpoint: mu_reg_reg[5]
-              (rising edge-triggered flip-flop clocked by clk)
-  Endpoint: r_reg[16] (rising edge-triggered flip-flop clocked by clk)
-  Path Group: clk
-  Path Type: max
-
-  Des/Clust/Port     Wire Load Model       Library
-  ------------------------------------------------
-  barrett_synth_wrap 280000                tsl18fs120_scl_ff
-
-  Point                                    Incr       Path
-  -----------------------------------------------------------
-  clock clk (rise edge)                    0.00       0.00
-  clock network delay (ideal)              0.00       0.00
-  mu_reg_reg[5]/CP (dfcrq1)                0.00       0.00 r
-  mu_reg_reg[5]/Q (dfcrq1)                 0.41       0.41 r
-  u_dut/mu[5] (Barrett_reminder)           0.00       0.41 r
-  u_dut/U1067/Z (buffd1)                   0.47       0.88 r
-  u_dut/U54/ZN (inv0d7)                    0.42       1.30 f
-  u_dut/U96/Z (buffd3)                     0.43       1.72 f
-  u_dut/U1069/Z (buffd1)                   0.35       2.08 f
-  u_dut/U1070/ZN (aoi22d1)                 0.26       2.34 r
-  u_dut/U1090/ZN (inv0d0)                  0.08       2.41 f
-  u_dut/U1091/ZN (nr03d0)                  0.34       2.76 r
-  u_dut/U56/ZN (inv0d0)                    0.35       3.10 f
-  u_dut/U687/ZN (inv0d2)                   0.40       3.50 r
-  u_dut/U4754/ZN (aoi22d1)                 0.04       3.55 f
-  u_dut/U118/ZN (nd02d0)                   0.10       3.64 r
-  u_dut/U4755/ZN (nr02d0)                  0.08       3.72 f
-  u_dut/U122/ZN (nd02d0)                   0.08       3.81 r
-  u_dut/U4756/ZN (inv0d0)                  0.07       3.88 f
-  u_dut/U4761/ZN (oai21d1)                 0.15       4.03 r
-  u_dut/intadd_234/U58/CO (ad01d0)         0.15       4.18 r
-  u_dut/intadd_234/U57/S (ad01d0)          0.18       4.36 f
-  u_dut/U1304/ZN (inv0d0)                  0.12       4.48 r
-  u_dut/U130/ZN (nd02d0)                   0.10       4.58 f
-  u_dut/U4934/Z (aor21d1)                  0.14       4.72 f
-  u_dut/intadd_268/U7/CO (ad01d0)          0.20       4.92 f
-  u_dut/intadd_268/U6/CO (ad01d0)          0.19       5.11 f
-  u_dut/intadd_268/U5/CO (ad01d0)          0.19       5.30 f
-  u_dut/intadd_268/U4/CO (ad01d0)          0.19       5.49 f
-  u_dut/intadd_268/U3/CO (ad01d0)          0.19       5.68 f
-  u_dut/intadd_268/U2/CO (ad01d0)          0.21       5.89 f
-  u_dut/U1281/ZN (aoim21d1)                0.13       6.02 f
-  u_dut/U1292/CO (ad01d0)                  0.17       6.19 f
-  u_dut/U1282/ZN (inv0d0)                  0.16       6.34 r
-  u_dut/U4946/ZN (oai21d1)                 0.08       6.42 f
-  u_dut/intadd_277/U5/CO (ad01d0)          0.19       6.61 f
-  u_dut/intadd_277/U4/CO (ad01d0)          0.19       6.79 f
-  u_dut/intadd_277/U3/CO (ad01d0)          0.19       6.98 f
-  u_dut/intadd_277/U2/CO (ad01d0)          0.21       7.19 f
-  u_dut/U4947/Z (aor21d1)                  0.15       7.35 f
-  u_dut/intadd_251/U13/CO (ad01d0)         0.18       7.52 f
-  u_dut/intadd_251/U12/CO (ad01d0)         0.19       7.71 f
-  u_dut/intadd_251/U11/CO (ad01d0)         0.19       7.90 f
-  u_dut/intadd_251/U10/CO (ad01d0)         0.19       8.09 f
-  u_dut/intadd_251/U9/CO (ad01d0)          0.19       8.28 f
-  u_dut/intadd_251/U8/CO (ad01d0)          0.19       8.47 f
-  u_dut/intadd_251/U7/CO (ad01d0)          0.19       8.65 f
-  u_dut/intadd_251/U6/CO (ad01d0)          0.19       8.84 f
-  u_dut/intadd_251/U5/CO (ad01d0)          0.19       9.03 f
-  u_dut/intadd_251/U4/CO (ad01d0)          0.19       9.22 f
-  u_dut/intadd_251/U3/CO (ad01d0)          0.19       9.41 f
-  u_dut/intadd_251/U2/CO (ad01d0)          0.21       9.61 f
-  u_dut/U4951/ZN (inv0d0)                  0.11       9.72 r
-  u_dut/U4952/ZN (oai21d1)                 0.07       9.79 f
-  u_dut/intadd_269/U7/CO (ad01d0)          0.18       9.97 f
-  u_dut/intadd_269/U6/CO (ad01d0)          0.19      10.16 f
-  u_dut/intadd_269/U5/CO (ad01d0)          0.19      10.35 f
-  u_dut/intadd_269/U4/CO (ad01d0)          0.19      10.54 f
-  u_dut/intadd_269/U3/CO (ad01d0)          0.19      10.72 f
-  u_dut/intadd_269/U2/CO (ad01d0)          0.22      10.94 f
-  u_dut/U236/CO (cg01d0)                   0.17      11.11 f
-  u_dut/U1459/ZN (aoim21d1)                0.13      11.24 f
-  u_dut/U1464/CO (ad01d0)                  0.20      11.44 f
-  u_dut/U4953/Z (aor21d1)                  0.15      11.60 f
-  u_dut/intadd_272/U6/CO (ad01d0)          0.18      11.78 f
-  u_dut/intadd_272/U5/CO (ad01d0)          0.19      11.96 f
-  u_dut/intadd_272/U4/CO (ad01d0)          0.19      12.15 f
-  u_dut/intadd_272/U3/CO (ad01d0)          0.19      12.34 f
-  u_dut/intadd_272/U2/CO (ad01d0)          0.18      12.52 f
-  u_dut/U1177/ZN (inv0d0)                  0.16      12.67 r
-  u_dut/U4955/ZN (oai21d1)                 0.08      12.75 f
-  u_dut/intadd_253/U12/CO (ad01d0)         0.19      12.93 f
-  u_dut/intadd_253/U11/CO (ad01d0)         0.19      13.12 f
-  u_dut/intadd_253/U10/CO (ad01d0)         0.19      13.31 f
-  u_dut/intadd_253/U9/CO (ad01d0)          0.19      13.50 f
-  u_dut/intadd_253/U8/CO (ad01d0)          0.19      13.69 f
-  u_dut/intadd_253/U7/CO (ad01d0)          0.19      13.88 f
-  u_dut/intadd_253/U6/CO (ad01d0)          0.19      14.06 f
-  u_dut/intadd_253/U5/CO (ad01d0)          0.19      14.25 f
-  u_dut/intadd_253/U4/CO (ad01d0)          0.19      14.44 f
-  u_dut/intadd_253/U3/CO (ad01d0)          0.19      14.63 f
-  u_dut/intadd_253/U2/S (ad01d0)           0.23      14.86 r
-  u_dut/U396/ZN (nd02d0)                   0.13      14.99 f
-  u_dut/U1157/ZN (oai21d1)                 0.10      15.09 r
-  u_dut/U397/Z (or02d0)                    0.12      15.21 r
-  u_dut/U426/ZN (nd02d0)                   0.10      15.31 f
-  u_dut/U570/S (ad01d1)                    0.52      15.83 r
-  u_dut/U11/ZN (invbd2)                    0.58      16.41 f
-  u_dut/U5004/ZN (nd03d0)                  0.21      16.62 r
-  u_dut/U5005/ZN (aon211d1)                0.17      16.79 f
-  u_dut/U625/ZN (inv0d1)                   0.30      17.09 r
-  u_dut/U626/ZN (aoi22d1)                  0.07      17.15 f
-  u_dut/U5251/ZN (nd03d0)                  0.12      17.27 r
-  u_dut/U5252/ZN (aon211d1)                0.11      17.37 f
-  u_dut/intadd_257/U9/CO (ad01d0)          0.23      17.60 f
-  u_dut/intadd_257/U8/CO (ad01d0)          0.19      17.79 f
-  u_dut/intadd_257/U7/CO (ad01d0)          0.19      17.98 f
-  u_dut/intadd_257/U6/CO (ad01d0)          0.19      18.17 f
-  u_dut/intadd_257/U5/CO (ad01d0)          0.19      18.36 f
-  u_dut/intadd_257/U4/CO (ad01d0)          0.19      18.54 f
-  u_dut/intadd_257/U3/CO (ad01d0)          0.19      18.73 f
-  u_dut/intadd_257/U2/CO (ad01d0)          0.15      18.88 f
-  u_dut/U1749/ZN (inv0d0)                  0.39      19.26 r
-  u_dut/U1750/ZN (oaim22d1)                0.11      19.37 f
-  u_dut/U1770/CO (ad01d0)                  0.23      19.60 f
-  u_dut/U1756/ZN (aoi21d1)                 0.19      19.79 r
-  u_dut/U1768/ZN (nr02d0)                  0.10      19.89 f
-  u_dut/U5254/ZN (aoi21d1)                 0.12      20.01 r
-  u_dut/intadd_265/U7/S (ad01d0)           0.21      20.22 f
-  u_dut/U1789/ZN (inv0d0)                  0.16      20.38 r
-  u_dut/U1793/Z (mx02d1)                   0.16      20.55 r
-  u_dut/U1794/ZN (aoi22d1)                 0.07      20.61 f
-  u_dut/U1824/CO (ad01d0)                  0.24      20.85 f
-  u_dut/U1818/CO (ad01d0)                  0.22      21.07 f
-  u_dut/U1799/ZN (aoi21d1)                 0.15      21.22 r
-  u_dut/U1809/CO (ad01d0)                  0.15      21.37 r
-  u_dut/U420/CO (ad01d0)                   0.25      21.63 r
-  u_dut/U5622/ZN (aoi22d1)                 0.08      21.71 f
-  u_dut/U5674/CO (ad01d0)                  0.22      21.93 f
-  u_dut/U5710/CO (ad01d0)                  0.15      22.08 f
-  u_dut/U5711/Z (xr03d1)                   0.20      22.28 r
-  u_dut/U5712/Z (xr03d1)                   0.19      22.47 f
-  u_dut/U5713/Z (xr03d1)                   0.19      22.67 r
-  u_dut/U5714/Z (xr03d1)                   0.20      22.86 f
-  u_dut/U5718/Z (xr03d1)                   0.17      23.04 f
-  u_dut/U67/ZN (nd03d0)                    0.08      23.12 r
-  u_dut/U5719/ZN (aon211d1)                0.09      23.21 f
-  u_dut/U66/ZN (nd03d0)                    0.10      23.31 r
-  u_dut/U5720/ZN (aon211d1)                0.09      23.39 f
-  u_dut/U65/ZN (nd03d0)                    0.10      23.49 r
-  u_dut/U5721/ZN (aon211d1)                0.09      23.58 f
-  u_dut/U64/ZN (nd03d0)                    0.09      23.67 r
-  u_dut/U5722/ZN (aon211d1)                0.09      23.76 f
-  u_dut/U63/ZN (nd03d0)                    0.09      23.85 r
-  u_dut/U5723/ZN (aon211d1)                0.09      23.94 f
-  u_dut/U62/ZN (nd03d0)                    0.09      24.04 r
-  u_dut/U5724/ZN (aon211d1)                0.09      24.12 f
-  u_dut/U61/ZN (nd03d0)                    0.09      24.22 r
-  u_dut/U5725/ZN (aon211d1)                0.09      24.31 f
-  u_dut/U60/ZN (nd03d0)                    0.09      24.40 r
-  u_dut/U5726/ZN (aon211d1)                0.09      24.49 f
-  u_dut/U59/ZN (nd03d0)                    0.09      24.58 r
-  u_dut/U5727/ZN (aon211d1)                0.08      24.66 f
-  u_dut/U5739/Z (xr03d1)                   0.19      24.85 f
-  u_dut/U5791/ZN (aoi31d1)                 0.10      24.95 r
-  u_dut/U5792/ZN (aon211d1)                0.28      25.23 f
-  u_dut/U5793/ZN (inv0d1)                  0.42      25.65 r
-  u_dut/U1/ZN (inv0d1)                     0.37      26.02 f
-  u_dut/U5835/ZN (oai211d1)                0.15      26.17 r
-  u_dut/U481/ZN (nd02d0)                   0.08      26.25 f
-  u_dut/U5836/ZN (oai21d1)                 0.05      26.31 r
-  u_dut/r[16] (Barrett_reminder)           0.00      26.31 r
-  r_reg[16]/D (dfcrq1)                     0.00      26.31 r
-  data arrival time                                  26.31
-
-  clock clk (rise edge)                   40.00      40.00
-  clock network delay (ideal)              0.00      40.00
-  clock uncertainty                       -0.50      39.50
-  r_reg[16]/CP (dfcrq1)                    0.00      39.50 r
-  library setup time                      -0.05      39.45
-  data required time                                 39.45
-  -----------------------------------------------------------
-  data required time                                 39.45
-  data arrival time                                 -26.31
-  -----------------------------------------------------------
-  slack (MET)                                        13.14
+  slack (MET)                                         0.01
 
 
 1
