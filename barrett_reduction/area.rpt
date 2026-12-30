@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : barrett_synth_wrap
+Version: W-2024.09-SP4
+Date   : Wed Dec 30 18:30:58 2026
+****************************************
+
+Library(s) Used:
+
+    tsl18fs120_scl_ss (File: /home/eic.eb.ac.in/Downloads/vlsisoftware/scl180-20261226T111016Z-1-001/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.db)
+
+Number of ports:                          168
+Number of nets:                          8250
+Number of cells:                         6384
+Number of combinational cells:           6218
+Number of sequential cells:               166
+Number of macros/black boxes:               0
+Number of buf/inv:                        596
+Number of references:                      65
+
+Combinational area:             202215.722820
+Buf/Inv area:                     8316.320095
+Noncombinational area:           11650.280205
+Macro/Black Box area:                0.000000
+Net Interconnect area:            6657.164147
+
+Total cell area:                213866.003025
+Total area:                     220523.167172
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area              Local cell area
+                                  --------------------  ------------------------------- 
+Hierarchical cell                 Absolute     Percent  Combi-       Noncombi-   Black-
+                                  Total        Total    national     national    boxes   Design
+--------------------------------  -----------  -------  -----------  ----------  ------  ---------
+barrett_synth_wrap                213866.0030    100.0  202215.7228  11650.2802  0.0000  barrett_synth_wrap
+--------------------------------  -----------  -------  -----------  ----------  ------  ---------
+Total                                                   202215.7228  11650.2802  0.0000
+
+1

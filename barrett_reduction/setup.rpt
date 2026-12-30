@@ -1,0 +1,390 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : barrett_synth_wrap
+Version: W-2024.09-SP4
+Date   : Wed Dec 30 18:29:20 2026
+****************************************
+
+Operating Conditions: tsl18fs120_scl_ss   Library: tsl18fs120_scl_ss
+Wire Load Model Mode: top
+
+  Startpoint: mu_reg_reg[5]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: r_reg[31] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  barrett_synth_wrap 280000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  mu_reg_reg[5]/CP (dfcrq2)                0.00       0.00 r
+  mu_reg_reg[5]/Q (dfcrq2)                 0.62       0.62 f
+  U121/ZN (inv0d1)                         0.41       1.03 r
+  U709/ZN (invbd2)                         0.61       1.64 f
+  U828/Z (xr02d1)                          0.61       2.25 r
+  U157/ZN (nd02d1)                         0.20       2.45 f
+  U1814/Z (buffd3)                         0.53       2.98 f
+  U888/Z (bufbd4)                          0.62       3.60 f
+  U2420/ZN (oai22d1)                       0.49       4.09 r
+  U2428/S (ad01d1)                         0.64       4.73 f
+  U2448/CO (ad01d1)                        0.60       5.34 f
+  U2450/CO (ad01d1)                        0.60       5.94 f
+  U2463/S (ad01d1)                         0.61       6.55 f
+  U2535/S (ad01d1)                         0.73       7.28 r
+  U3100/S (ad01d1)                         0.56       7.84 f
+  U3102/ZN (nr02d1)                        0.29       8.13 r
+  U3103/ZN (nr02d1)                        0.16       8.28 f
+  U3143/ZN (aoi21d1)                       0.35       8.63 r
+  U3144/ZN (oai21d1)                       0.16       8.79 f
+  U3152/ZN (aoi21d1)                       0.30       9.09 r
+  U3153/ZN (oai21d1)                       0.15       9.25 f
+  U347/Z (aor21d2)                         0.61       9.85 f
+  U160/ZN (inv0d1)                         0.28      10.14 r
+  U161/ZN (invbd4)                         0.44      10.58 f
+  U5044/ZN (nd02d0)                        0.46      11.03 r
+  U5046/CO (ad01d0)                        0.45      11.49 r
+  U327/S (ad01d1)                          0.59      12.08 f
+  U5120/S (ad01d1)                         0.72      12.80 r
+  U290/S (ad01d0)                          0.58      13.37 f
+  U777/Z (or02d1)                          0.39      13.77 f
+  U6163/ZN (aoi21d1)                       0.41      14.18 r
+  U6173/ZN (oai21d1)                       0.21      14.39 f
+  U6190/ZN (aoi21d1)                       0.32      14.71 r
+  U6191/ZN (oai21d1)                       0.21      14.91 f
+  U6193/CO (ad01d1)                        0.43      15.35 f
+  U6196/CO (ad01d1)                        0.42      15.77 f
+  U6199/CO (ad01d1)                        0.42      16.19 f
+  U6202/CO (ad01d1)                        0.42      16.61 f
+  U6205/CO (ad01d1)                        0.42      17.04 f
+  U6208/CO (ad01d1)                        0.42      17.46 f
+  U6211/CO (ad01d1)                        0.42      17.88 f
+  U6214/CO (ad01d1)                        0.42      18.30 f
+  U254/CO (ad01d0)                         0.40      18.70 f
+  U6219/Z (xr02d1)                         0.44      19.14 r
+  U6220/Z (mx02d1)                         0.22      19.36 r
+  r_reg[31]/D (dfcrq1)                     0.00      19.36 r
+  data arrival time                                  19.36
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -0.50      19.50
+  r_reg[31]/CP (dfcrq1)                    0.00      19.50 r
+  library setup time                      -0.14      19.36
+  data required time                                 19.36
+  -----------------------------------------------------------
+  data required time                                 19.36
+  data arrival time                                 -19.36
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: mu_reg_reg[25]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: r_reg[17] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  barrett_synth_wrap 280000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  mu_reg_reg[25]/CP (dfcrq1)               0.00       0.00 r
+  mu_reg_reg[25]/Q (dfcrq1)                0.66       0.66 f
+  U122/Z (bufbd4)                          0.40       1.06 f
+  U112/ZN (xn02d4)                         0.68       1.75 f
+  U100/ZN (nd02d1)                         0.50       2.25 r
+  U129/Z (bufbd4)                          0.62       2.86 r
+  U2759/Z (buffd3)                         0.58       3.44 r
+  U3491/ZN (oai22d1)                       0.24       3.68 f
+  U3521/CO (ad01d0)                        0.51       4.19 f
+  U3624/CO (ad01d0)                        0.65       4.84 f
+  U3680/CO (ad01d0)                        0.65       5.50 f
+  U563/CO (ad01d1)                         0.62       6.11 f
+  U523/CO (ad01d1)                         0.60       6.71 f
+  U3928/CO (ad01d1)                        0.55       7.26 f
+  U3926/S (ah01d1)                         0.85       8.11 r
+  U499/Z (buffd7)                          0.62       8.73 r
+  U4866/ZN (aoi22d1)                       0.23       8.96 f
+  U4925/CO (ad01d0)                        0.51       9.47 f
+  U5042/CO (ad01d1)                        0.60      10.07 f
+  U5109/S (ad01d0)                         0.71      10.77 r
+  U5099/S (ad01d0)                         0.62      11.39 f
+  U327/S (ad01d1)                          0.74      12.14 r
+  U5120/S (ad01d1)                         0.63      12.77 f
+  U776/Z (or02d1)                          0.40      13.17 f
+  U5125/ZN (aoi21d1)                       0.41      13.59 r
+  U5126/ZN (oai21d1)                       0.21      13.80 f
+  U5273/ZN (aoi21d1)                       0.32      14.11 r
+  U5274/ZN (oai21d1)                       0.20      14.32 f
+  U5708/ZN (oaim21d1)                      0.35      14.67 f
+  U773/Z (aor21d1)                         0.40      15.07 f
+  U261/CO (ad01d1)                         0.43      15.49 f
+  U5775/ZN (aoi21d2)                       0.42      15.92 r
+  U5837/ZN (oai21d2)                       0.27      16.19 f
+  U5893/ZN (aoi21d2)                       0.40      16.58 r
+  U5948/Z (xr02d1)                         0.47      17.05 f
+  U826/ZN (nd12d1)                         0.20      17.25 r
+  U5951/ZN (nd02d2)                        0.13      17.39 f
+  U5952/Z (aor21d1)                        0.25      17.64 f
+  U253/ZN (inv0d1)                         0.12      17.75 r
+  U252/ZN (nd02d1)                         0.11      17.86 f
+  U5967/ZN (oai211d1)                      0.16      18.02 r
+  U5968/ZN (oan211d1)                      0.08      18.10 f
+  U6019/Z (or02d1)                         0.48      18.59 f
+  U251/ZN (inv0d7)                         0.32      18.91 r
+  U6155/Z (mx02d1)                         0.37      19.28 f
+  r_reg[17]/D (dfcrq1)                     0.00      19.29 f
+  data arrival time                                  19.29
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -0.50      19.50
+  r_reg[17]/CP (dfcrq1)                    0.00      19.50 r
+  library setup time                      -0.15      19.35
+  data required time                                 19.35
+  -----------------------------------------------------------
+  data required time                                 19.35
+  data arrival time                                 -19.29
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: mu_reg_reg[25]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: r_reg[16] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  barrett_synth_wrap 280000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  mu_reg_reg[25]/CP (dfcrq1)               0.00       0.00 r
+  mu_reg_reg[25]/Q (dfcrq1)                0.66       0.66 f
+  U122/Z (bufbd4)                          0.40       1.06 f
+  U112/ZN (xn02d4)                         0.68       1.75 f
+  U100/ZN (nd02d1)                         0.50       2.25 r
+  U129/Z (bufbd4)                          0.62       2.86 r
+  U2759/Z (buffd3)                         0.58       3.44 r
+  U3491/ZN (oai22d1)                       0.24       3.68 f
+  U3521/CO (ad01d0)                        0.51       4.19 f
+  U3624/CO (ad01d0)                        0.65       4.84 f
+  U3680/CO (ad01d0)                        0.65       5.50 f
+  U563/CO (ad01d1)                         0.62       6.11 f
+  U523/CO (ad01d1)                         0.60       6.71 f
+  U3928/CO (ad01d1)                        0.55       7.26 f
+  U3926/S (ah01d1)                         0.85       8.11 r
+  U499/Z (buffd7)                          0.62       8.73 r
+  U4866/ZN (aoi22d1)                       0.23       8.96 f
+  U4925/CO (ad01d0)                        0.51       9.47 f
+  U5042/CO (ad01d1)                        0.60      10.07 f
+  U5109/S (ad01d0)                         0.71      10.77 r
+  U5099/S (ad01d0)                         0.62      11.39 f
+  U327/S (ad01d1)                          0.74      12.14 r
+  U5120/S (ad01d1)                         0.63      12.77 f
+  U776/Z (or02d1)                          0.40      13.17 f
+  U5125/ZN (aoi21d1)                       0.41      13.59 r
+  U5126/ZN (oai21d1)                       0.21      13.80 f
+  U5273/ZN (aoi21d1)                       0.32      14.11 r
+  U5274/ZN (oai21d1)                       0.20      14.32 f
+  U5708/ZN (oaim21d1)                      0.35      14.67 f
+  U773/Z (aor21d1)                         0.40      15.07 f
+  U261/CO (ad01d1)                         0.43      15.49 f
+  U5775/ZN (aoi21d2)                       0.42      15.92 r
+  U5837/ZN (oai21d2)                       0.27      16.19 f
+  U5893/ZN (aoi21d2)                       0.40      16.58 r
+  U5948/Z (xr02d1)                         0.47      17.05 f
+  U826/ZN (nd12d1)                         0.20      17.25 r
+  U5951/ZN (nd02d2)                        0.13      17.39 f
+  U5952/Z (aor21d1)                        0.25      17.64 f
+  U253/ZN (inv0d1)                         0.12      17.75 r
+  U252/ZN (nd02d1)                         0.11      17.86 f
+  U5967/ZN (oai211d1)                      0.16      18.02 r
+  U5968/ZN (oan211d1)                      0.08      18.10 f
+  U6019/Z (or02d1)                         0.48      18.59 f
+  U251/ZN (inv0d7)                         0.32      18.91 r
+  U6143/Z (mx02d1)                         0.37      19.28 f
+  r_reg[16]/D (dfcrq1)                     0.00      19.29 f
+  data arrival time                                  19.29
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -0.50      19.50
+  r_reg[16]/CP (dfcrq1)                    0.00      19.50 r
+  library setup time                      -0.15      19.35
+  data required time                                 19.35
+  -----------------------------------------------------------
+  data required time                                 19.35
+  data arrival time                                 -19.29
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: mu_reg_reg[25]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: r_reg[15] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  barrett_synth_wrap 280000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  mu_reg_reg[25]/CP (dfcrq1)               0.00       0.00 r
+  mu_reg_reg[25]/Q (dfcrq1)                0.66       0.66 f
+  U122/Z (bufbd4)                          0.40       1.06 f
+  U112/ZN (xn02d4)                         0.68       1.75 f
+  U100/ZN (nd02d1)                         0.50       2.25 r
+  U129/Z (bufbd4)                          0.62       2.86 r
+  U2759/Z (buffd3)                         0.58       3.44 r
+  U3491/ZN (oai22d1)                       0.24       3.68 f
+  U3521/CO (ad01d0)                        0.51       4.19 f
+  U3624/CO (ad01d0)                        0.65       4.84 f
+  U3680/CO (ad01d0)                        0.65       5.50 f
+  U563/CO (ad01d1)                         0.62       6.11 f
+  U523/CO (ad01d1)                         0.60       6.71 f
+  U3928/CO (ad01d1)                        0.55       7.26 f
+  U3926/S (ah01d1)                         0.85       8.11 r
+  U499/Z (buffd7)                          0.62       8.73 r
+  U4866/ZN (aoi22d1)                       0.23       8.96 f
+  U4925/CO (ad01d0)                        0.51       9.47 f
+  U5042/CO (ad01d1)                        0.60      10.07 f
+  U5109/S (ad01d0)                         0.71      10.77 r
+  U5099/S (ad01d0)                         0.62      11.39 f
+  U327/S (ad01d1)                          0.74      12.14 r
+  U5120/S (ad01d1)                         0.63      12.77 f
+  U776/Z (or02d1)                          0.40      13.17 f
+  U5125/ZN (aoi21d1)                       0.41      13.59 r
+  U5126/ZN (oai21d1)                       0.21      13.80 f
+  U5273/ZN (aoi21d1)                       0.32      14.11 r
+  U5274/ZN (oai21d1)                       0.20      14.32 f
+  U5708/ZN (oaim21d1)                      0.35      14.67 f
+  U773/Z (aor21d1)                         0.40      15.07 f
+  U261/CO (ad01d1)                         0.43      15.49 f
+  U5775/ZN (aoi21d2)                       0.42      15.92 r
+  U5837/ZN (oai21d2)                       0.27      16.19 f
+  U5893/ZN (aoi21d2)                       0.40      16.58 r
+  U5948/Z (xr02d1)                         0.47      17.05 f
+  U826/ZN (nd12d1)                         0.20      17.25 r
+  U5951/ZN (nd02d2)                        0.13      17.39 f
+  U5952/Z (aor21d1)                        0.25      17.64 f
+  U253/ZN (inv0d1)                         0.12      17.75 r
+  U252/ZN (nd02d1)                         0.11      17.86 f
+  U5967/ZN (oai211d1)                      0.16      18.02 r
+  U5968/ZN (oan211d1)                      0.08      18.10 f
+  U6019/Z (or02d1)                         0.48      18.59 f
+  U251/ZN (inv0d7)                         0.32      18.91 r
+  U6138/Z (mx02d1)                         0.37      19.28 f
+  r_reg[15]/D (dfcrq1)                     0.00      19.29 f
+  data arrival time                                  19.29
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -0.50      19.50
+  r_reg[15]/CP (dfcrq1)                    0.00      19.50 r
+  library setup time                      -0.15      19.35
+  data required time                                 19.35
+  -----------------------------------------------------------
+  data required time                                 19.35
+  data arrival time                                 -19.29
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: mu_reg_reg[25]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: r_reg[14] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  barrett_synth_wrap 280000                tsl18fs120_scl_ss
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  mu_reg_reg[25]/CP (dfcrq1)               0.00       0.00 r
+  mu_reg_reg[25]/Q (dfcrq1)                0.66       0.66 f
+  U122/Z (bufbd4)                          0.40       1.06 f
+  U112/ZN (xn02d4)                         0.68       1.75 f
+  U100/ZN (nd02d1)                         0.50       2.25 r
+  U129/Z (bufbd4)                          0.62       2.86 r
+  U2759/Z (buffd3)                         0.58       3.44 r
+  U3491/ZN (oai22d1)                       0.24       3.68 f
+  U3521/CO (ad01d0)                        0.51       4.19 f
+  U3624/CO (ad01d0)                        0.65       4.84 f
+  U3680/CO (ad01d0)                        0.65       5.50 f
+  U563/CO (ad01d1)                         0.62       6.11 f
+  U523/CO (ad01d1)                         0.60       6.71 f
+  U3928/CO (ad01d1)                        0.55       7.26 f
+  U3926/S (ah01d1)                         0.85       8.11 r
+  U499/Z (buffd7)                          0.62       8.73 r
+  U4866/ZN (aoi22d1)                       0.23       8.96 f
+  U4925/CO (ad01d0)                        0.51       9.47 f
+  U5042/CO (ad01d1)                        0.60      10.07 f
+  U5109/S (ad01d0)                         0.71      10.77 r
+  U5099/S (ad01d0)                         0.62      11.39 f
+  U327/S (ad01d1)                          0.74      12.14 r
+  U5120/S (ad01d1)                         0.63      12.77 f
+  U776/Z (or02d1)                          0.40      13.17 f
+  U5125/ZN (aoi21d1)                       0.41      13.59 r
+  U5126/ZN (oai21d1)                       0.21      13.80 f
+  U5273/ZN (aoi21d1)                       0.32      14.11 r
+  U5274/ZN (oai21d1)                       0.20      14.32 f
+  U5708/ZN (oaim21d1)                      0.35      14.67 f
+  U773/Z (aor21d1)                         0.40      15.07 f
+  U261/CO (ad01d1)                         0.43      15.49 f
+  U5775/ZN (aoi21d2)                       0.42      15.92 r
+  U5837/ZN (oai21d2)                       0.27      16.19 f
+  U5893/ZN (aoi21d2)                       0.40      16.58 r
+  U5948/Z (xr02d1)                         0.47      17.05 f
+  U826/ZN (nd12d1)                         0.20      17.25 r
+  U5951/ZN (nd02d2)                        0.13      17.39 f
+  U5952/Z (aor21d1)                        0.25      17.64 f
+  U253/ZN (inv0d1)                         0.12      17.75 r
+  U252/ZN (nd02d1)                         0.11      17.86 f
+  U5967/ZN (oai211d1)                      0.16      18.02 r
+  U5968/ZN (oan211d1)                      0.08      18.10 f
+  U6019/Z (or02d1)                         0.48      18.59 f
+  U251/ZN (inv0d7)                         0.32      18.91 r
+  U6128/Z (mx02d1)                         0.37      19.28 f
+  r_reg[14]/D (dfcrq1)                     0.00      19.29 f
+  data arrival time                                  19.29
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  clock uncertainty                       -0.50      19.50
+  r_reg[14]/CP (dfcrq1)                    0.00      19.50 r
+  library setup time                      -0.15      19.35
+  data required time                                 19.35
+  -----------------------------------------------------------
+  data required time                                 19.35
+  data arrival time                                 -19.29
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+1
