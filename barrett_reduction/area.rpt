@@ -3,30 +3,30 @@
 Report : area
 Design : barrett_synth_wrap
 Version: W-2024.09-SP4
-Date   : Wed Dec 30 18:57:45 2026
+Date   : Wed Dec 30 19:21:36 2026
 ****************************************
 
 Library(s) Used:
 
-    tsl18fs120_scl_ss (File: /home/eic.eb.ac.in/Downloads/vlsisoftware/scl180-20261226T111016Z-1-001/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.db)
+    tsl18fs120_scl_ff (File: /home/eic.eb.ac.in/Downloads/vlsisoftware/scl180-20261226T111016Z-1-001/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ff/tsl18fs120_scl_ff.db)
 
-Number of ports:                          168
-Number of nets:                          8858
-Number of cells:                         7058
-Number of combinational cells:           6892
+Number of ports:                          334
+Number of nets:                          8044
+Number of cells:                         6838
+Number of combinational cells:           6671
 Number of sequential cells:               166
 Number of macros/black boxes:               0
-Number of buf/inv:                       1263
-Number of references:                      94
+Number of buf/inv:                        876
+Number of references:                       4
 
-Combinational area:             202251.182961
-Buf/Inv area:                    19339.970130
-Noncombinational area:           11195.890045
+Combinational area:             155979.661355
+Buf/Inv area:                    10827.670026
+Noncombinational area:           10970.320068
 Macro/Black Box area:                0.000000
-Net Interconnect area:            9286.436589
+Net Interconnect area:            9283.945791
 
-Total cell area:                213447.073006
-Total area:                     222733.509596
+Total cell area:                166949.981423
+Total area:                     176233.927214
 
 Hierarchical area distribution
 ------------------------------
@@ -35,9 +35,10 @@ Hierarchical area distribution
                                   --------------------  ------------------------------- 
 Hierarchical cell                 Absolute     Percent  Combi-       Noncombi-   Black-
                                   Total        Total    national     national    boxes   Design
---------------------------------  -----------  -------  -----------  ----------  ------  ---------
-barrett_synth_wrap                213447.0730    100.0  202251.1830  11195.8900  0.0000  barrett_synth_wrap
---------------------------------  -----------  -------  -----------  ----------  ------  ---------
-Total                                                   202251.1830  11195.8900  0.0000
+--------------------------------  -----------  -------  -----------  ----------  ------  ----------------
+barrett_synth_wrap                166949.9814    100.0     200.6400  10970.3201  0.0000  barrett_synth_wrap
+u_dut                             155779.0214     93.3  155779.0214      0.0000  0.0000  Barrett_reminder
+--------------------------------  -----------  -------  -----------  ----------  ------  ----------------
+Total                                                   155979.6614  10970.3201  0.0000
 
 1

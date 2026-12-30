@@ -4,24 +4,24 @@ Report : power
         -analysis_effort low
 Design : barrett_synth_wrap
 Version: W-2024.09-SP4
-Date   : Wed Dec 30 18:52:28 2026
+Date   : Wed Dec 30 19:21:36 2026
 ****************************************
 
 
 Library(s) Used:
 
-    tsl18fs120_scl_ss (File: /home/eic.eb.ac.in/Downloads/vlsisoftware/scl180-20261226T111016Z-1-001/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.db)
+    tsl18fs120_scl_ff (File: /home/eic.eb.ac.in/Downloads/vlsisoftware/scl180-20261226T111016Z-1-001/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ff/tsl18fs120_scl_ff.db)
 
 
-Operating Conditions: tsl18fs120_scl_ss   Library: tsl18fs120_scl_ss
+Operating Conditions: tsl18fs120_scl_ff   Library: tsl18fs120_scl_ff
 Wire Load Model Mode: top
 
 Design        Wire Load Model            Library
 ------------------------------------------------
-barrett_synth_wrap     280000            tsl18fs120_scl_ss
+barrett_synth_wrap     280000            tsl18fs120_scl_ff
 
 
-Global Operating Voltage = 1.62 
+Global Operating Voltage = 1.98 
 Power-specific unit information :
     Voltage Units = 1V
     Capacitance Units = 1.000000pf
@@ -35,12 +35,12 @@ Attributes
 i - Including register clock pin internal power
 
 
-  Cell Internal Power  =   1.1212 mW   (42%)
-  Net Switching Power  =   1.5265 mW   (58%)
+  Cell Internal Power  =   1.5521 mW   (44%)
+  Net Switching Power  =   1.9679 mW   (56%)
                          ---------
-Total Dynamic Power    =   2.6477 mW  (100%)
+Total Dynamic Power    =   3.5200 mW  (100%)
 
-Cell Leakage Power     =   2.3237 uW
+Cell Leakage Power     = 164.0172 nW
 
 
                  Internal         Switching           Leakage            Total
@@ -49,10 +49,10 @@ Power Group      Power            Power               Power              Power  
 io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
 memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
 black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
-clock_network      0.2189            0.0000            0.0000            0.2189  (   8.26%)  i
-register       3.5662e-02        5.6432e-02        1.7839e+05        9.2272e-02  (   3.48%)
+clock_network      0.3608            0.0000            0.0000            0.3608  (  10.25%)  i
+register       5.8346e-02            0.1051        1.7172e+04            0.1635  (   4.64%)
 sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
-combinational      0.8667            1.4700        2.1453e+06            2.3388  (  88.26%)
+combinational      1.1330            1.8627        1.4685e+05            2.9959  (  85.11%)
 --------------------------------------------------------------------------------------------------
-Total              1.1212 mW         1.5265 mW     2.3237e+06 pW         2.6500 mW
+Total              1.5521 mW         1.9679 mW     1.6402e+05 pW         3.5202 mW
 1
