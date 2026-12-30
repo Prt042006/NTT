@@ -6,7 +6,7 @@ Report : timing
         -max_paths 1
 Design : barrett_synth_wrap
 Version: W-2024.09-SP4
-Date   : Wed Dec 30 19:21:38 2026
+Date   : Wed Dec 30 19:41:47 2026
 ****************************************
 
 Operating Conditions: tsl18fs120_scl_ff   Library: tsl18fs120_scl_ff

@@ -1,0 +1,71 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : barrett_synth_wrap
+Version: W-2024.09-SP4
+Date   : Wed Dec 30 19:40:03 2026
+****************************************
+
+
+   max_transition
+
+                             Required        Actual
+   Net                      Transition     Transition        Slack
+   -----------------------------------------------------------------
+   n8942                        1.00           1.40          -0.40  (VIOLATED)
+       PIN :   U157/I           1.00           1.40          -0.40  (VIOLATED)
+       PIN :   U395/ZN          1.00           1.40          -0.40  (VIOLATED)
+   n5921                        1.00           1.25          -0.25  (VIOLATED)
+       PIN :   U4061/A1         1.00           1.25          -0.25  (VIOLATED)
+       PIN :   U241/A2          1.00           1.25          -0.25  (VIOLATED)
+       PIN :   U8415/ZN         1.00           1.25          -0.25  (VIOLATED)
+   n6257                        1.00           1.23          -0.23  (VIOLATED)
+       PIN :   U8672/C2         1.00           1.23          -0.23  (VIOLATED)
+       PIN :   U3471/A1         1.00           1.23          -0.23  (VIOLATED)
+       PIN :   U215/I           1.00           1.23          -0.23  (VIOLATED)
+       PIN :   U4114/ZN         1.00           1.23          -0.23  (VIOLATED)
+   n4044                        1.00           1.17          -0.17  (VIOLATED)
+       PIN :   U385/I           1.00           1.17          -0.17  (VIOLATED)
+       PIN :   U2108/Z          1.00           1.17          -0.17  (VIOLATED)
+   x_reg[48]                    1.00           1.08          -0.08  (VIOLATED)
+       PIN :   U9875/B1         1.00           1.08          -0.08  (VIOLATED)
+       PIN :   U9112/B2         1.00           1.08          -0.08  (VIOLATED)
+       PIN :   U9018/A1         1.00           1.08          -0.08  (VIOLATED)
+       PIN :   U8919/B2         1.00           1.08          -0.08  (VIOLATED)
+       PIN :   U7737/B2         1.00           1.08          -0.08  (VIOLATED)
+       PIN :   U156/I           1.00           1.08          -0.08  (VIOLATED)
+       PIN :   x_reg_reg[48]/Q
+                                1.00           1.08          -0.08  (VIOLATED)
+   x_reg[36]                    1.00           1.07          -0.07  (VIOLATED)
+       PIN :   U7380/B1         1.00           1.07          -0.07  (VIOLATED)
+       PIN :   U7379/B2         1.00           1.07          -0.07  (VIOLATED)
+       PIN :   U6873/B1         1.00           1.07          -0.07  (VIOLATED)
+       PIN :   U6871/B2         1.00           1.07          -0.07  (VIOLATED)
+       PIN :   U4134/A3         1.00           1.07          -0.07  (VIOLATED)
+       PIN :   U340/I           1.00           1.07          -0.07  (VIOLATED)
+       PIN :   x_reg_reg[36]/Q
+                                1.00           1.07          -0.07  (VIOLATED)
+   x_reg[15]                    1.00           1.05          -0.05  (VIOLATED)
+       PIN :   U8718/C2         1.00           1.05          -0.05  (VIOLATED)
+       PIN :   U8637/B1         1.00           1.05          -0.05  (VIOLATED)
+       PIN :   U8626/B1         1.00           1.05          -0.05  (VIOLATED)
+       PIN :   U4392/A2         1.00           1.05          -0.05  (VIOLATED)
+       PIN :   U983/A1          1.00           1.05          -0.05  (VIOLATED)
+       PIN :   U376/I           1.00           1.05          -0.05  (VIOLATED)
+       PIN :   x_reg_reg[15]/Q
+                                1.00           1.05          -0.05  (VIOLATED)
+
+   -----------------------------------------------------------------
+   Total                      7                  -1.25  
+
+   max_leakage_power
+
+                             Required        Actual
+   Design                   Leakage Power  Leakage Power     Slack
+   -----------------------------------------------------------------
+   barrett_synth_wrap           0.00       4439083.50     -4439083.50
+                                                                    (VIOLATED)
+
+
+1

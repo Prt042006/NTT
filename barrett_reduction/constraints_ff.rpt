@@ -1,0 +1,32 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : barrett_synth_wrap
+Version: W-2024.09-SP4
+Date   : Wed Dec 30 19:41:39 2026
+****************************************
+
+
+   max_capacitance
+
+                             Required        Actual
+   Net                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   u_dut/n3034                  0.60           0.63          -0.03  (VIOLATED)
+   u_dut/n3816                  0.60           0.62          -0.02  (VIOLATED)
+
+   -----------------------------------------------------------------
+   Total                      2                  -0.05  
+
+   max_leakage_power
+
+                             Required        Actual
+   Design                   Leakage Power  Leakage Power     Slack
+   -----------------------------------------------------------------
+   barrett_synth_wrap           0.00       185772.56      -185772.56
+                                                                    (VIOLATED)
+
+
+1
