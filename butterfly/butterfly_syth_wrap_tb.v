@@ -1,4 +1,4 @@
-`include "barrett_synth_wrap.v"
+`include "butterfly_synth_wrap.v"
 
 module buttery_test;
 
