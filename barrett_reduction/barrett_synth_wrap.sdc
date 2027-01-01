@@ -9,7 +9,7 @@
 # 1. Target Clock Definition (EDIT CLK_PERIOD to sweep frequencies)
 #    100.0 ns = 10 MHz  |  40.0 ns = 25 MHz  |  20.0 ns = 50 MHz  |  10.0 ns = 100 MHz
 # ------------------------------------------------------------------------------
-set CLK_PERIOD 20.0
+set CLK_PERIOD 18.0
 
 create_clock -name clk -period $CLK_PERIOD [get_ports clk]
 
